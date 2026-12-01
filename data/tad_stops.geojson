@@ -6,6 +6,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1041097790315395,
+          48.35803367255702
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496706",
+        "name": "103 Rue Grande Misy",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0532932808779156,
+          48.36783802075531
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496756",
+        "name": "14 Route de Marolles",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0372640466811207,
+          48.38394837277192
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496708",
+        "name": "25 Route de Barbey",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4091091015191943,
           48.97613898109351
         ]
@@ -841,16 +904,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.415430709742587,
-          48.999505150254
+          2.9316529146056003,
+          48.33574721022836
         ]
       },
       "properties": {
-        "id": "IDFM:490589",
-        "name": "Arthur Rimbaud",
+        "id": "IDFM:15987",
+        "name": "Arrêt des cars",
         "code": "",
         "territories": [
-          "TàD Roissy Villiers-le-Bel"
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -868,6 +931,27 @@
       },
       "properties": {
         "id": "IDFM:490590",
+        "name": "Arthur Rimbaud",
+        "code": "",
+        "territories": [
+          "TàD Roissy Villiers-le-Bel"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.415430709742587,
+          48.999505150254
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490589",
         "name": "Arthur Rimbaud",
         "code": "",
         "territories": [
@@ -1420,12 +1504,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3511846194541812,
-          48.49587821569317
+          2.35110366875004,
+          48.49476223815476
         ]
       },
       "properties": {
-        "id": "IDFM:492341",
+        "id": "IDFM:492344",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1443,12 +1527,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.35110366875004,
-          48.49476223815476
+          2.3511846194541812,
+          48.49587821569317
         ]
       },
       "properties": {
-        "id": "IDFM:492344",
+        "id": "IDFM:492341",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1593,6 +1677,27 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9057645857962866,
+          48.38479845247609
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15777",
+        "name": "Bas Clos",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -1846,9 +1951,11 @@
         "name": "Belle Étoile",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -1867,9 +1974,11 @@
         "name": "Belle Étoile",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -2020,6 +2129,48 @@
         ],
         "routes": [
           "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.020719667846161,
+          48.420550570833974
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9757",
+        "name": "Bibliothèque",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.944757818615785,
+          48.307898913895244
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15999",
+        "name": "Bichereau",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -2280,6 +2431,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0185522202774915,
+          48.406597329240114
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16169",
+        "name": "Bois de Chatillon",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.152239468957335,
           48.646467344153464
         ]
@@ -2416,6 +2588,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0810170398157846,
+          48.361461533907296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15781",
+        "name": "Bord de l'Yonne",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
         ],
         "routes": [
           "TàD"
@@ -2683,6 +2876,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9964991842709563,
+          48.42404295456111
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15855",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.95931954824077,
+          48.41796341520155
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9723",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0688159608132337,
           48.54991321326158
         ]
@@ -2927,6 +3162,35 @@
         ],
         "routes": [
           "TàD 4342"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.951275377221551,
+          48.36254084389459
+        ]
+      },
+      "properties": {
+        "id": "IDFM:18747",
+        "name": "Bréau - Cinéma",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -3183,9 +3447,11 @@
         "name": "Canada",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -3204,9 +3470,11 @@
         "name": "Canada",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -3413,6 +3681,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.7001681237134347,
+          49.002802344482305
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495008",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6947407202420344,
           49.03561816801045
         ]
@@ -3422,9 +3711,11 @@
         "name": "Centre",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Saint-Pathus"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -3548,9 +3839,11 @@
         "name": "Centre",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Saint-Pathus"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -3772,6 +4065,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.700290816427585,
+          49.00285660329032
+        ]
+      },
+      "properties": {
+        "id": "IDFM:423774",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.733995856714621,
           49.01057924938564
         ]
@@ -3835,12 +4149,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.696222459513594,
+          48.98338737664167
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13001",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6978054737844737,
+          48.9836971101819
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13002",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.702617990089405,
           49.0618935899641
         ]
       },
       "properties": {
         "id": "IDFM:38238",
+        "name": "Centre Bus de Dammartin",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7025761690020067,
+          49.062028359696406
+        ]
+      },
+      "properties": {
+        "id": "IDFM:462052",
         "name": "Centre Bus de Dammartin",
         "code": "",
         "territories": [
@@ -4076,6 +4453,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.953609741423807,
+          48.363999272211
+        ]
+      },
+      "properties": {
+        "id": "IDFM:18746",
+        "name": "Centre Commercial Bréau",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0755843293181213,
           49.07727414575198
         ]
@@ -4265,6 +4671,90 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.671236320162495,
+          48.965786498851216
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13009",
+        "name": "Centre de Gressy",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.671784487790595,
+          48.965491251565055
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13008",
+        "name": "Centre de Gressy",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.696370565296484,
+          48.967390461822546
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13066",
+        "name": "Centre de Messy",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6953468630562893,
+          48.96727995740819
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13067",
+        "name": "Centre de Messy",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7619497493751424,
           48.85245754633832
         ]
@@ -4422,6 +4912,27 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0050401310665045,
+          48.26656882799703
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16042",
+        "name": "Centre Launoy",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -4615,6 +5126,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.978262242542781,
+          48.39852684341316
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15791",
+        "name": "CFA",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -5270,6 +5802,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.053080578361692,
+          48.41129209828236
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496724",
+        "name": "Chemin Bailly",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0539934815432583,
           49.1736216975076
         ]
@@ -5392,6 +5945,48 @@
         ],
         "routes": [
           "TàD 4318"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8960412453479027,
+          48.384088579775586
+        ]
+      },
+      "properties": {
+        "id": "IDFM:426531",
+        "name": "Chemin des Moules",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.00377115609052,
+          48.42414190718461
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16140",
+        "name": "Chemin des Ânes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -5811,6 +6406,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0237665047721296,
+          48.343681921820284
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15828",
+        "name": "Château",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0560315297132234,
+          48.36529964904898
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15796",
+        "name": "Château",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4937945792632417,
           48.5057384642491
         ]
@@ -6084,6 +6721,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.041034138286626,
+          48.38627727640617
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37697",
+        "name": "Cimetière",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.451980866274271,
           48.98992100104106
         ]
@@ -6157,6 +6815,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9666858856496927,
+          48.39568122057129
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15793",
+        "name": "Cimetière",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -6283,6 +6962,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9296940275712147,
+          48.337437507115425
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496704",
+        "name": "Cimetière aux Ânes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -6747,6 +7447,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.999134772867168,
+          48.43380411117572
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16166",
+        "name": "Clos Mellot",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9364529394166852,
           48.96814885157316
         ]
@@ -6802,6 +7523,27 @@
         ],
         "routes": [
           "TàD 4595"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.694468067713925,
+          49.063356748822464
+        ]
+      },
+      "properties": {
+        "id": "IDFM:38247",
+        "name": "Clément Ader",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -7114,6 +7856,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.703338920793103,
+          49.03870590634219
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495035",
+        "name": "Collège Georges Brassens",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.703107499139471,
+          49.038516507723784
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495034",
+        "name": "Collège Georges Brassens",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.70301222651616,
+          49.03843534640287
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495033",
+        "name": "Collège Georges Brassens",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7035711656215224,
           49.03875143852055
         ]
@@ -7219,6 +8024,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.705378099864309,
+          49.01196012946732
+        ]
+      },
+      "properties": {
+        "id": "IDFM:39065",
+        "name": "Collège Juilly",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3546483993537533,
           48.47727471662614
         ]
@@ -7232,6 +8058,69 @@
         ],
         "routes": [
           "TàD 4344"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.650658460684201,
+          48.97329989277884
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495040",
+        "name": "Collège Langevin - Lycée Balzac",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6502776332939315,
+          48.973055990001555
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495039",
+        "name": "Collège Langevin - Lycée Balzac",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.650835306973443,
+          48.973408315697824
+        ]
+      },
+      "properties": {
+        "id": "IDFM:426932",
+        "name": "Collège Langevin - Lycée Balzac",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -7368,6 +8257,29 @@
         ],
         "routes": [
           "TàD 4591"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9699658779848335,
+          48.40055826721201
+        ]
+      },
+      "properties": {
+        "id": "IDFM:24969",
+        "name": "Collège Paul Éluard",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -7657,6 +8569,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0036119714393053,
+          48.27133754380186
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496720",
+        "name": "Cornoy",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.220627638550088,
           48.68760125118337
         ]
@@ -7806,6 +8739,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9780876176288493,
+          48.363691436953715
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15808",
+        "name": "Couture",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.2386256579739974,
           48.850145123896546
         ]
@@ -7894,6 +8848,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.67136690776173,
+          49.050995274509006
+        ]
+      },
+      "properties": {
+        "id": "IDFM:38272",
+        "name": "Croisement",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6715270816528416,
+          49.05162512847299
+        ]
+      },
+      "properties": {
+        "id": "IDFM:423814",
+        "name": "Croisement",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6708460497898607,
           49.051155698388065
         ]
@@ -7961,6 +8957,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0058923704120994,
+          48.41606298743763
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15790",
+        "name": "Croix Chute",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0235151325454463,
+          48.385202440965934
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7162",
+        "name": "Croix de la Mission",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4490147718248165,
           49.09954507304798
         ]
@@ -7973,6 +9011,35 @@
           "TàD Luzarches - Goussainville"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.957546745550931,
+          48.370640410972754
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15810",
+        "name": "Croix de Six",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -8574,6 +9641,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9497664467893694,
+          48.415791598461524
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496716",
+        "name": "Domaine du Plessis",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.681424767229405,
           49.06164145599934
         ]
@@ -8588,6 +9676,27 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9797090855047097,
+          48.3602459252528
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496758",
+        "name": "Domaine Saint Georges",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -8639,6 +9748,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.979747633444667,
+          48.36532016233439
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15906",
+        "name": "Désiré Thoison",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4410145992343093,
           48.57518377657067
         ]
@@ -8673,6 +9803,48 @@
         ],
         "routes": [
           "TàD 4318"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9171273328234677,
+          48.451021129753485
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9739",
+        "name": "Echou",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9042050500778,
+          48.38082964273004
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496712",
+        "name": "Eglise de la Grande Paroisse",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -8741,6 +9913,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.00025606355517,
+          48.269475122578605
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496718",
+        "name": "Epigny",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -8914,6 +10107,27 @@
         ],
         "routes": [
           "TàD 2429"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9608418951388513,
+          48.38820320445066
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15926",
+        "name": "Faubourg Saint-Maurice",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -9379,6 +10593,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.000485722854149,
+          48.3291450919231
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16160",
+        "name": "Fresnes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6759714511225834,
           49.078189202716906
         ]
@@ -9593,6 +10828,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.984836489787658,
+          48.41646700708344
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15836",
+        "name": "Gardeloup",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.2682997289822517,
           48.61570784794554
         ]
@@ -9784,12 +11040,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.371021173277814,
-          48.532572031826476
+          2.3704280360829735,
+          48.53233499714854
         ]
       },
       "properties": {
-        "id": "IDFM:492899",
+        "id": "IDFM:492898",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -9805,12 +11061,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3704280360829735,
-          48.53233499714854
+          2.371021173277814,
+          48.532572031826476
         ]
       },
       "properties": {
-        "id": "IDFM:492898",
+        "id": "IDFM:492899",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -10151,6 +11407,132 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.698996831229926,
+          49.032760529366655
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495032",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6991734078656733,
+          49.03296778327963
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495031",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6989153548515983,
+          49.03266141527712
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495048",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6989560669338637,
+          49.032715468166515
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495047",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.699078255804311,
+          49.03286863506337
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495046",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.699132695359288,
+          49.032913730476956
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495045",
+        "name": "Gare de Dammartin - Juilly - Saint-Mard",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6988746428541015,
           49.03260736237111
         ]
@@ -10181,9 +11563,11 @@
         "name": "Gare de Dammartin - Juilly - Saint-Mard",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Saint-Pathus"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -10390,6 +11774,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.897036932998428,
+          48.37912324647037
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15832",
+        "name": "Gare de La Grande-Paroisse",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.50140877169012,
           49.04923219278951
         ]
@@ -10562,27 +11967,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6431962994770806,
-          48.97587670910175
-        ]
-      },
-      "properties": {
-        "id": "IDFM:21220",
-        "name": "Gare de Mitry - Claye",
-        "code": "",
-        "territories": [
-          "TàD Goêle"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.6431146482554793,
           48.975831504623045
         ]
@@ -10595,6 +11979,35 @@
           "TàD Roissy Sud"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.943237008541513,
+          48.38001806290482
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15834",
+        "name": "Gare de Montereau Quai 11",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -11116,6 +12529,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.759994030226735,
+          48.97230957976792
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13026",
+        "name": "Gare Routière",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0125220356498703,
           48.561023937839124
         ]
@@ -11280,6 +12714,27 @@
         ],
         "routes": [
           "TàD 4595"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.663769351570941,
+          49.047566405039
+        ]
+      },
+      "properties": {
+        "id": "IDFM:38275",
+        "name": "Gazon",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -11649,6 +13104,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.004338338649903,
+          48.41786235349323
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15838",
+        "name": "Grand Buisson",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.96465562978833,
+          48.24060564215029
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496730",
+        "name": "Grand Courcelles",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.228156694998702,
           48.69017780083209
         ]
@@ -11659,6 +13156,27 @@
         "code": "",
         "territories": [
           "TàD Courtaboeuf"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.96907084265221,
+          48.36028861028292
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15841",
+        "name": "Grand Fossard",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -11747,6 +13265,27 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.943445247355453,
+          48.37475505407166
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15812",
+        "name": "Grande Garenne",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -12303,6 +13842,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.8966787139951657,
+          48.382730630692826
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496710",
+        "name": "Gymnase",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.499637526462715,
           49.0612647472218
         ]
@@ -12439,6 +13999,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.032305502910402,
+          48.337184057997256
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16172",
+        "name": "Hameau de Chevinois",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -12775,6 +14356,27 @@
         "code": "",
         "territories": [
           "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9931062717481924,
+          48.42579711184069
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16040",
+        "name": "Heurtebise",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -13846,27 +15448,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.4303567992386688,
-          48.99682529476417
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490645",
-        "name": "Jules Ferry",
-        "code": "",
-        "territories": [
-          "TàD Roissy Villiers-le-Bel"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.1936228737386005,
           48.79748841581844
         ]
@@ -13880,6 +15461,27 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.4303567992386688,
+          48.99682529476417
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490645",
+        "name": "Jules Ferry",
+        "code": "",
+        "territories": [
+          "TàD Roissy Villiers-le-Bel"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -14258,6 +15860,27 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0150416465411927,
+          48.321199687345256
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496764",
+        "name": "La Bondue",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -14835,6 +16458,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.990319966136515,
+          48.3620736325071
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16154",
+        "name": "La Grande Plaine",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3403089950939067,
           48.53946742323654
         ]
@@ -15328,6 +16972,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.982563173628458,
+          48.42504033002689
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15850",
+        "name": "La Morelle",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4157867166613083,
           48.97513755578922
         ]
@@ -15584,6 +17249,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.886457433033496,
+          48.387687470780705
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15853",
+        "name": "La Roche",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.701463010606704,
           49.010547706569824
         ]
@@ -15593,9 +17279,11 @@
         "name": "La Rochelle",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Juilly"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -15614,9 +17302,11 @@
         "name": "La Rochelle",
         "code": "",
         "territories": [
+          "TàD Goêle",
           "TàD Roissy Juilly"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -15678,6 +17368,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0099973398543276,
+          48.25568150305102
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496742",
+        "name": "La Roustière",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -16344,6 +18055,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.362635349960048,
+          48.53268929897715
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492920",
+        "name": "Le Bouchet",
+        "code": "",
+        "territories": [
+          "TàD 4301/4530"
+        ],
+        "routes": [
+          "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3630166642104222,
           48.53252041902086
         ]
@@ -16365,19 +18097,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.362635349960048,
-          48.53268929897715
+          3.0173673699786727,
+          48.25575263074654
         ]
       },
       "properties": {
-        "id": "IDFM:492920",
-        "name": "Le Bouchet",
+        "id": "IDFM:16004",
+        "name": "Le Bouloy / École",
         "code": "",
         "territories": [
-          "TàD 4301/4530"
+          "TàD Montereau Sud"
         ],
         "routes": [
-          "TàD 4301"
+          "TàD"
         ]
       }
     },
@@ -16619,21 +18351,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3446030759248573,
-          48.53298708468618
+          3.016220467459004,
+          48.425571292412386
         ]
       },
       "properties": {
-        "id": "IDFM:492711",
-        "name": "Le Domaine",
+        "id": "IDFM:9794",
+        "name": "Le Crayon",
         "code": "",
         "territories": [
-          "TàD 4301/4530",
-          "TàD 4305"
+          "TàD Montereau Nord"
         ],
         "routes": [
-          "TàD 4305",
-          "TàD 4301"
+          "TàD"
         ]
       }
     },
@@ -16665,6 +18395,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.3446030759248573,
+          48.53298708468618
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492711",
+        "name": "Le Domaine",
+        "code": "",
+        "territories": [
+          "TàD 4301/4530",
+          "TàD 4305"
+        ],
+        "routes": [
+          "TàD 4305",
+          "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0435046770168857,
           49.158676351672845
         ]
@@ -16675,6 +18428,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9968624176456395,
+          48.452795291077436
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496700",
+        "name": "Le Fresnoy",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -16801,6 +18575,48 @@
         "code": "",
         "territories": [
           "TàD Nangis / La-Chapelle-Rablais"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9935107498550417,
+          48.43418178476902
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15869",
+        "name": "Le Maulny 1",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9987967700338625,
+          48.434829695076
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15871",
+        "name": "Le Maulny 2",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -17022,6 +18838,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0740750828764667,
+          48.41711958462904
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9733",
+        "name": "Le Plessis",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.072647865014994,
+          48.420997952168506
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496726",
+        "name": "Le Plessis Haut",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3041694592055686,
           48.386059592829056
         ]
@@ -17056,6 +18914,27 @@
         ],
         "routes": [
           "TàD 4342"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9897134091970146,
+          48.42613873065204
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16115",
+        "name": "Le Puits",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -17116,6 +18995,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0078939379425087,
+          48.425419199199474
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9795",
+        "name": "Le Rôty",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -17253,12 +19153,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5141461930488807,
-          48.9511436707861
+          2.5134747382647786,
+          48.95140173326391
         ]
       },
       "properties": {
-        "id": "IDFM:490961",
+        "id": "IDFM:39010",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -17274,12 +19174,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5134747382647786,
-          48.95140173326391
+          2.5141461930488807,
+          48.9511436707861
         ]
       },
       "properties": {
-        "id": "IDFM:39010",
+        "id": "IDFM:490961",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -17549,6 +19449,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0296802994863197,
+          48.25243007621629
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496736",
+        "name": "Les Basses Loges",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0454589533902445,
+          48.2549263891674
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496738",
+        "name": "Les Bergeries",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.8755761139571874,
           48.969266253694265
         ]
@@ -17559,6 +19501,27 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9854716836811646,
+          48.367561215004805
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15782",
+        "name": "Les Bordes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -17646,6 +19609,27 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0449451051441123,
+          48.26854884028312
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496734",
+        "name": "Les Chapelles",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -17836,6 +19820,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Goussainville"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9370401709473,
+          48.41209695360924
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15807",
+        "name": "Les Courreaux",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -18214,6 +20219,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.005987250836917,
+          48.29985011575658
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496722",
+        "name": "Les Joncheries",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.394715262192335,
           49.00743253708836
         ]
@@ -18287,6 +20313,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sarcelles"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9460337958912834,
+          48.299882949227054
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496698",
+        "name": "Les Marais",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -18392,6 +20439,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.023350266909723,
+          48.25722720026957
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496740",
+        "name": "Les Moines / Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -18871,6 +20939,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.026937066893366,
+          48.420837209017535
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9796",
+        "name": "Les Repentailles",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.299753160478858,
           48.655844996105856
         ]
@@ -18934,6 +21023,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.946976966818307,
+          48.394432507785766
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16035",
+        "name": "Les Rosiers",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.688143635193716,
           49.05243370167812
         ]
@@ -18976,6 +21086,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0203035756654044,
+          48.25309787931664
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496744",
+        "name": "Les Sorins",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7906899488670143,
           49.07657350278965
         ]
@@ -19007,6 +21138,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Saint-Pathus"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9928438834742654,
+          48.367381952885935
+        ]
+      },
+      "properties": {
+        "id": "IDFM:482778",
+        "name": "Les Terrasses de l'Yonne",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -19112,6 +21264,27 @@
         "code": "",
         "territories": [
           "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0105011205296877,
+          48.41740314699182
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9797",
+        "name": "Les Tuileries",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -19320,6 +21493,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.915652909876141,
+          48.3838612447971
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15861",
+        "name": "Libération",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9452166271456015,
+          48.463263279819486
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9721",
+        "name": "Libération",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.3087055441559654,
           48.56171250287824
         ]
@@ -19333,6 +21548,27 @@
         ],
         "routes": [
           "TàD 3209"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.961956547937216,
+          48.28509753299291
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16006",
+        "name": "Lichiot",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -19895,6 +22131,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9587564705394156,
+          48.394932006075756
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7164",
+        "name": "Lycée André Malraux",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.666836246630545,
+          49.047134357200825
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495043",
+        "name": "Lycée Charles de Gaulle",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6667406107962797,
+          49.04711610852906
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495042",
+        "name": "Lycée Charles de Gaulle",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6669182614709253,
           49.04714357633433
         ]
@@ -19923,6 +22224,27 @@
       "properties": {
         "id": "IDFM:487088",
         "name": "Lycée Charles de Gaulle",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.680652303495407,
+          49.06487636276093
+        ]
+      },
+      "properties": {
+        "id": "IDFM:40328",
+        "name": "Lycée Charlotte Delbo",
         "code": "",
         "territories": [
           "TàD Goêle"
@@ -20513,6 +22835,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.943204009143146,
+          48.292039177268634
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425061",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.8734134088447647,
           49.086699517653706
         ]
@@ -20565,6 +22908,69 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.929507691270732,
+          48.375818201034114
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15866",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0198393507837196,
+          48.344186476041386
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15851",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.056619301300117,
+          48.40963509807058
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9735",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -20874,27 +23280,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.36056018500943,
-          48.49292430038563
-        ]
-      },
-      "properties": {
-        "id": "IDFM:485653",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD 4305"
-        ],
-        "routes": [
-          "TàD 4305"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.675283313060493,
           49.074419933673994
         ]
@@ -20910,6 +23295,27 @@
         "routes": [
           "TàD",
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.36056018500943,
+          48.49292430038563
+        ]
+      },
+      "properties": {
+        "id": "IDFM:485653",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD 4305"
+        ],
+        "routes": [
+          "TàD 4305"
         ]
       }
     },
@@ -21233,6 +23639,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9428336398797037,
+          48.25409353180695
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16010",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.934686264466788,
           48.968719199040926
         ]
@@ -21287,31 +23714,6 @@
           "TàD Pays de Limours"
         ],
         "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.664845469683524,
-          48.914798740908296
-        ]
-      },
-      "properties": {
-        "id": "IDFM:493049",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Bassin Chellois",
-          "TàD Desserte Hôpital",
-          "TàD Dimanche"
-        ],
-        "routes": [
-          "TàD",
-          "TàD",
           "TàD"
         ]
       }
@@ -21384,6 +23786,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0346171640619377,
+          48.386553723369694
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7161",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.1236669850238243,
           48.671429509911626
         ]
@@ -21396,6 +23819,31 @@
           "TàD Pays de Limours"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.956657336351052,
+          48.38486397134993
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16135",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -21908,6 +24356,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.664845469683524,
+          48.914798740908296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:493049",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassin Chellois",
+          "TàD Desserte Hôpital",
+          "TàD Dimanche"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3601955357913136,
           48.49285936320734
         ]
@@ -22069,6 +24542,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.969682985883767,
+          48.28195068040234
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496690",
+        "name": "Mairie / Eglise",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -22418,6 +24912,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.991426598907232,
+          48.281837288176035
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425070",
+        "name": "Mairie Diant",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4708870545633492,
           49.002487109829666
         ]
@@ -22543,6 +25058,27 @@
         "routes": [
           "TàD",
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9200853634017117,
+          48.37341008030013
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15867",
+        "name": "Maison Rouge",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -22712,6 +25248,48 @@
         ],
         "routes": [
           "TàD 3209"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9355591239432623,
+          48.37458008976263
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15773",
+        "name": "Marais d'Air",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.940599805235549,
+          48.3712988924723
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16155",
+        "name": "Marais du Saule",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -23337,6 +25915,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0022352625308057,
+          48.224091105758156
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496752",
+        "name": "Maurepas",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.2932933269401894,
           48.558702009249565
         ]
@@ -23431,6 +26030,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9755680385714207,
+          48.410779660483
+        ]
+      },
+      "properties": {
+        "id": "IDFM:462222",
+        "name": "Merlange",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -23572,6 +26192,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.642487588255741,
+          48.9756407986849
+        ]
+      },
+      "properties": {
+        "id": "IDFM:491792",
+        "name": "Mitry - Claye",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.292520973780435,
           48.65953526097337
         ]
@@ -23677,6 +26318,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.882246768155544,
+          48.38003614235834
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15879",
+        "name": "Montgelard",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0047342845260636,
           49.08093460834664
         ]
@@ -23729,6 +26391,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Goussainville"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9911100559127073,
+          48.32036357494074
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15880",
+        "name": "Montmachoux",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -23813,6 +26496,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.96913210442782,
+          48.27886442795927
+        ]
+      },
+      "properties": {
+        "id": "IDFM:33978",
+        "name": "Monument",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -23967,6 +26671,27 @@
         "routes": [
           "TàD 4305",
           "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.966945006183886,
+          48.28433425479765
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496694",
+        "name": "Moulin de la Tour",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -24283,6 +27008,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9806878889078043,
+          48.41533284486095
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15883",
+        "name": "Nanon",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -24730,6 +27476,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Goussainville"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9698154898284446,
+          48.28596354675227
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496692",
+        "name": "Paradis",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -25561,6 +28328,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9922830963529186,
+          48.416476721770124
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15897",
+        "name": "Petit Buisson",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9693408511335146,
+          48.24442195303457
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496728",
+        "name": "Petit Courcelles",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9571739946719986,
+          48.36409058253515
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15898",
+        "name": "Petit Fossard",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3791659574683544,
           48.36058251782634
         ]
@@ -25691,6 +28521,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.887939282499029,
+          48.37686580231227
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15778",
+        "name": "Petit Passeur",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.32349201140133,
           48.53987670700591
         ]
@@ -25806,6 +28657,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9404160797328234,
+          48.4142938493056
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16138",
+        "name": "Petites Maisons",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -26808,6 +29680,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.088911397344656,
+          48.3593955868131
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15873",
+        "name": "Place des Erables",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.2619726060605867,
           48.61510208920912
         ]
@@ -26944,6 +29837,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.90401231129401,
+          48.38283576000753
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496714",
+        "name": "Place du Muguet",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -27304,6 +30218,35 @@
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9542284280806093,
+          48.38224501171037
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15860",
+        "name": "Place Lepesme",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
           "TàD",
           "TàD"
         ]
@@ -29209,6 +32152,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.026828222823115,
+          48.33999249690049
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16157",
+        "name": "Route de Chevinois",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.908510131455276,
           49.11301021903042
         ]
@@ -29463,6 +32427,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.942368216105142,
+          48.33477223115936
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15985",
+        "name": "Rudignon",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7069418760821486,
           49.01342065685364
         ]
@@ -29536,6 +32521,27 @@
         "code": "",
         "territories": [
           "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.986672625487821,
+          48.37052131006988
+        ]
+      },
+      "properties": {
+        "id": "IDFM:462219",
+        "name": "Rue de Bray",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -29652,12 +32658,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8750579803250298,
-          49.047490273435024
+          1.875085920093301,
+          49.04746355752579
         ]
       },
       "properties": {
-        "id": "IDFM:490497",
+        "id": "IDFM:32830",
         "name": "Rue de l'Aulnaie",
         "code": "",
         "territories": [
@@ -29673,12 +32679,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.875085920093301,
-          49.04746355752579
+          1.8750579803250298,
+          49.047490273435024
         ]
       },
       "properties": {
-        "id": "IDFM:32830",
+        "id": "IDFM:490497",
         "name": "Rue de l'Aulnaie",
         "code": "",
         "territories": [
@@ -29859,6 +32865,48 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.903166223299544,
+          48.387567345613874
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16119",
+        "name": "Rue de la Garenne",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9782815606322393,
+          48.38446505318388
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496686",
+        "name": "Rue de la Grande Haie Est",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -30254,6 +33302,27 @@
         "routes": [
           "TàD 4342",
           "TàD 4343"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.016438563769369,
+          48.34496973442963
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16128",
+        "name": "Rue des Sablons",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -30750,6 +33819,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.974644171789494,
+          48.365040277971566
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15908",
+        "name": "Rue du Port",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4694256244272554,
           48.49776055928412
         ]
@@ -30876,6 +33966,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9637790956269665,
+          48.28130120751296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496695",
+        "name": "Rue Pasteur",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.2842297613047036,
           48.561638567160315
         ]
@@ -30972,6 +34083,35 @@
           "TàD Luzarches - Goussainville"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9543871053622546,
+          48.386158645917696
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15916",
+        "name": "Rustic / Place du Marché au Blé",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -31304,6 +34444,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0176246911544675,
+          48.380642122477276
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9240",
+        "name": "Saint Donain",
+        "code": "",
+        "territories": [
+          "TàD Montereau Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5092550888295206,
           48.947122033566984
         ]
@@ -31325,6 +34486,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9840174072315433,
+          48.398986586399175
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15935",
+        "name": "Saint Pierre Mûriers",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5519258359154873,
           48.98290824239541
         ]
@@ -31335,6 +34517,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.992850744212129,
+          48.217513529794886
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496754",
+        "name": "Saint-André",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
         ],
         "routes": [
           "TàD"
@@ -31486,6 +34689,90 @@
         "code": "",
         "territories": [
           "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.705071754213794,
+          49.01294849442016
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497715",
+        "name": "Saint-Louis",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9578561965885406,
+          48.38990255444124
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15928",
+        "name": "Saint-Nicolas",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9903128325376063,
+          48.400822576606146
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15931",
+        "name": "Saint-Pierre Centre Commercial",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.900154510243456,
+          48.38734892648063
+        ]
+      },
+      "properties": {
+        "id": "IDFM:30615",
+        "name": "Salle des Fêtes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -31856,6 +35143,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.935149287555093,
+          48.389361503836625
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15918",
+        "name": "Sept Grés",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7313689034485313,
           48.741419065057684
         ]
@@ -31971,6 +35279,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.964575302318736,
+          48.38026027608587
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496688",
+        "name": "Solétanche",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -32534,6 +35863,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.019815288553339,
+          48.42367249701564
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9798",
+        "name": "Stop Route de Provins",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4514225901788063,
           48.56511213210926
         ]
@@ -32673,6 +36023,27 @@
         ],
         "routes": [
           "TàD 3209"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.874583994767366,
+          48.376564526134565
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15920",
+        "name": "Tavers",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -33059,6 +36430,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0201453058652263,
+          48.403070410608834
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15939",
+        "name": "Tréchy",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.674867966097128,
           49.05334262900235
         ]
@@ -33307,6 +36699,27 @@
         ],
         "routes": [
           "TàD 2429"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.962247938065445,
+          48.273526953694834
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496697",
+        "name": "Vaucorneille",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -33928,6 +37341,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.996892650466445,
+          48.3989606329422
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15924",
+        "name": "Village",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.28048703392102,
           48.56120666960399
         ]
@@ -33941,6 +37375,111 @@
         ],
         "routes": [
           "TàD 3209"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.976101772661663,
+          48.24736573697162
+        ]
+      },
+      "properties": {
+        "id": "IDFM:34067",
+        "name": "Villechasson",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.927651563207,
+          48.25255562787512
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16011",
+        "name": "Villeflambeau",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9466810320906855,
+          48.24661832405193
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496732",
+        "name": "Villefranche",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9910839315648032,
+          48.23562587764885
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496748",
+        "name": "Villemaugis",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0106381522733745,
+          48.226358082860756
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496750",
+        "name": "Villeneuve Les Ormes",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -33980,6 +37519,69 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.00397527963232,
+          48.44229660220027
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496702",
+        "name": "Villiers",
+        "code": "",
+        "territories": [
+          "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.01448137012912,
+          48.246044615201704
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496746",
+        "name": "Villoiseau",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.704549087641239,
+          48.987076991916
+        ]
+      },
+      "properties": {
+        "id": "IDFM:479713",
+        "name": "Vineuil",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
         ],
         "routes": [
           "TàD"
@@ -34064,6 +37666,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.974509046318953,
+          48.39313710872864
+        ]
+      },
+      "properties": {
+        "id": "IDFM:496762",
+        "name": "ZA Confluent",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
         ],
         "routes": [
           "TàD"
@@ -34335,6 +37958,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.95681278635777,
+          48.3764880600786
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15943",
+        "name": "ZAC de la Sucrerie",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6576075936601384,
           48.992509387572696
         ]
@@ -34398,6 +38050,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9839755807344766,
+          48.358906043370574
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16164",
+        "name": "ZAC Tournesols",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4570819943886675,
           48.990807453616036
         ]
@@ -34431,6 +38104,35 @@
           "TàD Roissy Villiers-le-Bel"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.966395302660353,
+          48.385316967449874
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15864",
+        "name": "ZI Clomarts",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -34484,12 +38186,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9250512906350825,
+          48.385289041211635
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15944",
+        "name": "Zone Artisanale",
+        "code": "",
+        "territories": [
+          "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6831834628035294,
           49.03579504690774
         ]
       },
       "properties": {
         "id": "IDFM:495049",
+        "name": "Zone Commerciale",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.683008093308493,
+          49.035398945565355
+        ]
+      },
+      "properties": {
+        "id": "IDFM:477634",
         "name": "Zone Commerciale",
         "code": "",
         "territories": [
@@ -34660,6 +38404,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9735043542660247,
+          48.34952937378793
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15826",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.019785795641656,
+          48.345329101820845
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15822",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9212126027909315,
           49.025243451889175
         ]
@@ -34723,6 +38509,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9459873302039923,
+          48.25313227355161
+        ]
+      },
+      "properties": {
+        "id": "IDFM:33643",
+        "name": "École Chevry-en-Sereine",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.501859390683434,
           49.08494877619302
         ]
@@ -34733,6 +38540,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.985311817827712,
+          48.35982389885695
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15912",
+        "name": "École de Police",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
         ],
         "routes": [
           "TàD"
@@ -35338,27 +39166,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490510",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.356793379935906,
           49.076560177124286
         ]
@@ -35456,6 +39263,98 @@
         ],
         "routes": [
           "TàD 4591"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9753540840946378,
+          48.34831518409928
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15816",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.985269949841579,
+          48.364709191835104
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15814",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.958127979241756,
+          48.386843775739
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15820",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre",
+          "TàD Montereau Est",
+          "TàD Montereau Nord",
+          "TàD Montereau Ouest",
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.925674221193729,
+          48.374583299819314
+        ]
+      },
+      "properties": {
+        "id": "IDFM:15824",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -35590,6 +39489,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9388197080926486,
+          48.29963651310295
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16132",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7171342858745984,
           49.062117461540566
         ]
@@ -35647,6 +39567,27 @@
         "routes": [
           "TàD 4342",
           "TàD 4343"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -35754,6 +39695,48 @@
         ],
         "routes": [
           "TàD 4592"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.648331904009696,
+          48.97193525084489
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13021",
+        "name": "Établissements Scolaires",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6483736107719413,
+          48.97182746497446
+        ]
+      },
+      "properties": {
+        "id": "IDFM:13020",
+        "name": "Établissements Scolaires",
+        "code": "",
+        "territories": [
+          "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     }

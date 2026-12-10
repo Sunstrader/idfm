@@ -1030,12 +1030,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3556950113064423,
-          48.50996381549992
+          2.355384624050566,
+          48.509881166929404
         ]
       },
       "properties": {
-        "id": "IDFM:492714",
+        "id": "IDFM:492713",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1051,12 +1051,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.355384624050566,
-          48.509881166929404
+          2.3556950113064423,
+          48.50996381549992
         ]
       },
       "properties": {
-        "id": "IDFM:492713",
+        "id": "IDFM:492714",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1504,12 +1504,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3511846194541812,
-          48.49587821569317
+          2.35110366875004,
+          48.49476223815476
         ]
       },
       "properties": {
-        "id": "IDFM:492341",
+        "id": "IDFM:492344",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1527,12 +1527,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.35110366875004,
-          48.49476223815476
+          2.3511846194541812,
+          48.49587821569317
         ]
       },
       "properties": {
-        "id": "IDFM:492344",
+        "id": "IDFM:492341",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1577,27 +1577,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5254716083202715,
-          48.98935291388587
-        ]
-      },
-      "properties": {
-        "id": "IDFM:39188",
-        "name": "Aéroville - Belle Borne",
-        "code": "",
-        "territories": [
-          "TàD Roissy Sud"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.525456302607451,
           48.98953269875869
         ]
@@ -1616,6 +1595,27 @@
           "TàD",
           "TàD",
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5254716083202715,
+          48.98935291388587
+        ]
+      },
+      "properties": {
+        "id": "IDFM:39188",
+        "name": "Aéroville - Belle Borne",
+        "code": "",
+        "territories": [
+          "TàD Roissy Sud"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -4233,6 +4233,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.787711092139121,
+          49.07539040560065
+        ]
+      },
+      "properties": {
+        "id": "IDFM:423536",
+        "name": "Centre Commercial",
+        "code": "",
+        "territories": [
+          "TàD Roissy Saint-Pathus"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5281787012889376,
           49.1005291149285
         ]
@@ -4323,27 +4344,6 @@
       },
       "properties": {
         "id": "IDFM:423652",
-        "name": "Centre Commercial",
-        "code": "",
-        "territories": [
-          "TàD Roissy Saint-Pathus"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.787711092139121,
-          49.07539040560065
-        ]
-      },
-      "properties": {
-        "id": "IDFM:423536",
         "name": "Centre Commercial",
         "code": "",
         "territories": [
@@ -5718,12 +5718,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.073480176354592,
-          48.65244764413527
+          2.0746035383497685,
+          48.65264527648071
         ]
       },
       "properties": {
-        "id": "IDFM:492932",
+        "id": "IDFM:492931",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -5781,12 +5781,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.0746035383497685,
-          48.65264527648071
+          2.073480176354592,
+          48.65244764413527
         ]
       },
       "properties": {
-        "id": "IDFM:492931",
+        "id": "IDFM:492932",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -13125,12 +13125,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.1573963583361544,
-          48.9186443357777
+          3.157245773398518,
+          48.918482664551014
         ]
       },
       "properties": {
-        "id": "IDFM:10716",
+        "id": "IDFM:10715",
         "name": "Gouffre du Biercy",
         "code": "",
         "territories": [
@@ -13146,12 +13146,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.157245773398518,
-          48.918482664551014
+          3.1573963583361544,
+          48.9186443357777
         ]
       },
       "properties": {
-        "id": "IDFM:10715",
+        "id": "IDFM:10716",
         "name": "Gouffre du Biercy",
         "code": "",
         "territories": [
@@ -23129,19 +23129,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5434317844610783,
-          49.09754893045887
+          2.366623255612802,
+          48.55128715634199
         ]
       },
       "properties": {
-        "id": "IDFM:38784",
+        "id": "IDFM:477381",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD Roissy Fosses"
+          "TàD 4301/4530"
         ],
         "routes": [
-          "TàD"
+          "TàD 4301"
         ]
       }
     },
@@ -23171,19 +23171,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.366623255612802,
-          48.55128715634199
+          2.5434317844610783,
+          49.09754893045887
         ]
       },
       "properties": {
-        "id": "IDFM:477381",
+        "id": "IDFM:38784",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD 4301/4530"
+          "TàD Roissy Fosses"
         ],
         "routes": [
-          "TàD 4301"
+          "TàD"
         ]
       }
     },
@@ -23356,6 +23356,31 @@
           "TàD Roissy Othis"
         ],
         "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.664845469683524,
+          48.914798740908296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:493049",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassin Chellois",
+          "TàD Desserte Hôpital",
+          "TàD Dimanche"
+        ],
+        "routes": [
+          "TàD",
           "TàD",
           "TàD"
         ]
@@ -23765,31 +23790,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.664845469683524,
-          48.914798740908296
-        ]
-      },
-      "properties": {
-        "id": "IDFM:493049",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Bassin Chellois",
-          "TàD Desserte Hôpital",
-          "TàD Dimanche"
-        ],
-        "routes": [
-          "TàD",
-          "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.0483238792083975,
           48.646411338825814
         ]
@@ -23853,16 +23853,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.1236669850238243,
-          48.671429509911626
+          3.0346171640619377,
+          48.386553723369694
         ]
       },
       "properties": {
-        "id": "IDFM:4748",
+        "id": "IDFM:7161",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD Pays de Limours"
+          "TàD Montereau Est"
         ],
         "routes": [
           "TàD"
@@ -23874,16 +23874,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.0346171640619377,
-          48.386553723369694
+          2.1236669850238243,
+          48.671429509911626
         ]
       },
       "properties": {
-        "id": "IDFM:7161",
+        "id": "IDFM:4748",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD Montereau Est"
+          "TàD Pays de Limours"
         ],
         "routes": [
           "TàD"
@@ -32721,12 +32721,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.875085920093301,
-          49.04746355752579
+          1.8750579803250298,
+          49.047490273435024
         ]
       },
       "properties": {
-        "id": "IDFM:32830",
+        "id": "IDFM:490497",
         "name": "Rue de l'Aulnaie",
         "code": "",
         "territories": [
@@ -32742,12 +32742,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8750579803250298,
-          49.047490273435024
+          1.875085920093301,
+          49.04746355752579
         ]
       },
       "properties": {
-        "id": "IDFM:490497",
+        "id": "IDFM:32830",
         "name": "Rue de l'Aulnaie",
         "code": "",
         "territories": [

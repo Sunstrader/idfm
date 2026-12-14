@@ -1030,12 +1030,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3556950113064423,
-          48.50996381549992
+          2.355384624050566,
+          48.509881166929404
         ]
       },
       "properties": {
-        "id": "IDFM:492714",
+        "id": "IDFM:492713",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1051,12 +1051,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.355384624050566,
-          48.509881166929404
+          2.3556950113064423,
+          48.50996381549992
         ]
       },
       "properties": {
-        "id": "IDFM:492713",
+        "id": "IDFM:492714",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1577,6 +1577,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.5254716083202715,
+          48.98935291388587
+        ]
+      },
+      "properties": {
+        "id": "IDFM:39188",
+        "name": "Aéroville - Belle Borne",
+        "code": "",
+        "territories": [
+          "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.525456302607451,
           48.98953269875869
         ]
@@ -1595,27 +1616,6 @@
           "TàD",
           "TàD",
           "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.5254716083202715,
-          48.98935291388587
-        ]
-      },
-      "properties": {
-        "id": "IDFM:39188",
-        "name": "Aéroville - Belle Borne",
-        "code": "",
-        "territories": [
-          "TàD Roissy Sud"
-        ],
-        "routes": [
           "TàD"
         ]
       }
@@ -2339,6 +2339,27 @@
         ],
         "routes": [
           "TàD 4305"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2823768115022247,
+          48.60420731709973
+        ]
+      },
+      "properties": {
+        "id": "IDFM:498026",
+        "name": "Bois Badeau",
+        "code": "",
+        "territories": [
+          "TàD 4591"
+        ],
+        "routes": [
+          "TàD 4591"
         ]
       }
     },
@@ -4296,27 +4317,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3360113146296793,
-          48.668096884061974
-        ]
-      },
-      "properties": {
-        "id": "IDFM:483598",
-        "name": "Centre Commercial",
-        "code": "",
-        "territories": [
-          "TàD 4592"
-        ],
-        "routes": [
-          "TàD 4592"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.7884797602140248,
           49.07484328517743
         ]
@@ -4330,6 +4330,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3360113146296793,
+          48.668096884061974
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483598",
+        "name": "Centre Commercial",
+        "code": "",
+        "territories": [
+          "TàD 4592"
+        ],
+        "routes": [
+          "TàD 4592"
         ]
       }
     },
@@ -5718,27 +5739,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.0746035383497685,
-          48.65264527648071
-        ]
-      },
-      "properties": {
-        "id": "IDFM:492931",
-        "name": "Chaumusson",
-        "code": "",
-        "territories": [
-          "TàD Pays de Limours"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.0734132584934235,
           48.6523931513129
         ]
@@ -5787,6 +5787,27 @@
       },
       "properties": {
         "id": "IDFM:492932",
+        "name": "Chaumusson",
+        "code": "",
+        "territories": [
+          "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0746035383497685,
+          48.65264527648071
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492931",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -11061,12 +11082,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3704280360829735,
-          48.53233499714854
+          2.371021173277814,
+          48.532572031826476
         ]
       },
       "properties": {
-        "id": "IDFM:492898",
+        "id": "IDFM:492899",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -11082,12 +11103,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.371021173277814,
-          48.532572031826476
+          2.3704280360829735,
+          48.53233499714854
         ]
       },
       "properties": {
-        "id": "IDFM:492899",
+        "id": "IDFM:492898",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -12248,12 +12269,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3154102550753746,
-          48.653561247641505
+          2.315302710970623,
+          48.65347967362162
         ]
       },
       "properties": {
-        "id": "IDFM:483617",
+        "id": "IDFM:11799",
         "name": "Gare de Sainte-Geneviève-des-Bois",
         "code": "",
         "territories": [
@@ -12269,12 +12290,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.315302710970623,
-          48.65347967362162
+          2.3154102550753746,
+          48.653561247641505
         ]
       },
       "properties": {
-        "id": "IDFM:11799",
+        "id": "IDFM:483617",
         "name": "Gare de Sainte-Geneviève-des-Bois",
         "code": "",
         "territories": [
@@ -12699,6 +12720,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.320928582382462,
+          48.66562823866123
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483608",
+        "name": "Garenne",
+        "code": "",
+        "territories": [
+          "TàD 4592"
+        ],
+        "routes": [
+          "TàD 4592"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.687921078009767,
           49.05759431141819
         ]
@@ -12714,27 +12756,6 @@
         "routes": [
           "TàD",
           "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.320928582382462,
-          48.66562823866123
-        ]
-      },
-      "properties": {
-        "id": "IDFM:483608",
-        "name": "Garenne",
-        "code": "",
-        "territories": [
-          "TàD 4592"
-        ],
-        "routes": [
-          "TàD 4592"
         ]
       }
     },
@@ -18097,12 +18118,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.304183343255005,
-          48.64227023435925
+          2.3045872364162197,
+          48.643540918895724
         ]
       },
       "properties": {
-        "id": "IDFM:483615",
+        "id": "IDFM:483612",
         "name": "Le Boqueteau",
         "code": "",
         "territories": [
@@ -18118,12 +18139,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3045872364162197,
-          48.643540918895724
+          2.304183343255005,
+          48.64227023435925
         ]
       },
       "properties": {
-        "id": "IDFM:483612",
+        "id": "IDFM:483615",
         "name": "Le Boqueteau",
         "code": "",
         "territories": [
@@ -20916,12 +20937,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6912669166321246,
-          49.065533509326805
+          2.691349820686472,
+          49.06539884943325
         ]
       },
       "properties": {
-        "id": "IDFM:481043",
+        "id": "IDFM:481045",
         "name": "Les Prés Boucher",
         "code": "",
         "territories": [
@@ -20937,12 +20958,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.691349820686472,
-          49.06539884943325
+          2.6912669166321246,
+          49.065533509326805
         ]
       },
       "properties": {
-        "id": "IDFM:481045",
+        "id": "IDFM:481043",
         "name": "Les Prés Boucher",
         "code": "",
         "territories": [
@@ -21254,12 +21275,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.303370904525343,
-          48.639063181015196
+          2.302948232658907,
+          48.63818816890947
         ]
       },
       "properties": {
-        "id": "IDFM:483628",
+        "id": "IDFM:483626",
         "name": "Les Tilleuls",
         "code": "",
         "territories": [
@@ -21296,12 +21317,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.302948232658907,
-          48.63818816890947
+          2.303370904525343,
+          48.639063181015196
         ]
       },
       "properties": {
-        "id": "IDFM:483626",
+        "id": "IDFM:483628",
         "name": "Les Tilleuls",
         "code": "",
         "territories": [
@@ -23171,6 +23192,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.5434317844610783,
+          49.09754893045887
+        ]
+      },
+      "properties": {
+        "id": "IDFM:38784",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9154945419766394,
           48.558080041480785
         ]
@@ -23205,27 +23247,6 @@
         ],
         "routes": [
           "TàD 4301"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.5434317844610783,
-          49.09754893045887
-        ]
-      },
-      "properties": {
-        "id": "IDFM:38784",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Roissy Fosses"
-        ],
-        "routes": [
-          "TàD"
         ]
       }
     },
@@ -23420,31 +23441,6 @@
           "TàD Sud Meulan - Les Mureaux"
         ],
         "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.664845469683524,
-          48.914798740908296
-        ]
-      },
-      "properties": {
-        "id": "IDFM:493049",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Bassin Chellois",
-          "TàD Desserte Hôpital",
-          "TàD Dimanche"
-        ],
-        "routes": [
-          "TàD",
-          "TàD",
           "TàD"
         ]
       }
@@ -23832,6 +23828,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.664845469683524,
+          48.914798740908296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:493049",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassin Chellois",
+          "TàD Desserte Hôpital",
+          "TàD Dimanche"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0483238792083975,
           48.646411338825814
         ]
@@ -23895,16 +23916,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.0346171640619377,
-          48.386553723369694
+          2.1236669850238243,
+          48.671429509911626
         ]
       },
       "properties": {
-        "id": "IDFM:7161",
+        "id": "IDFM:4748",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD Montereau Est"
+          "TàD Pays de Limours"
         ],
         "routes": [
           "TàD"
@@ -23916,16 +23937,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.1236669850238243,
-          48.671429509911626
+          3.0346171640619377,
+          48.386553723369694
         ]
       },
       "properties": {
-        "id": "IDFM:4748",
+        "id": "IDFM:7161",
         "name": "Mairie",
         "code": "",
         "territories": [
-          "TàD Pays de Limours"
+          "TàD Montereau Est"
         ],
         "routes": [
           "TàD"
@@ -39594,6 +39615,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9388197080926486,
           48.29963651310295
         ]
@@ -39672,27 +39714,6 @@
         "routes": [
           "TàD 4342",
           "TàD 4343"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490510",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
         ]
       }
     },

@@ -174,27 +174,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.261313058055181,
-          48.40317357568285
-        ]
-      },
-      "properties": {
-        "id": "IDFM:485693",
-        "name": "Abribus",
-        "code": "",
-        "territories": [
-          "TàD 4342"
-        ],
-        "routes": [
-          "TàD 4342"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           1.8471384449486548,
           49.10590041729051
         ]
@@ -222,6 +201,27 @@
       },
       "properties": {
         "id": "IDFM:485691",
+        "name": "Abribus",
+        "code": "",
+        "territories": [
+          "TàD 4342"
+        ],
+        "routes": [
+          "TàD 4342"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.261313058055181,
+          48.40317357568285
+        ]
+      },
+      "properties": {
+        "id": "IDFM:485693",
         "name": "Abribus",
         "code": "",
         "territories": [
@@ -925,12 +925,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.415430709742587,
-          48.999505150254
+          2.4156363060251063,
+          48.999452197947264
         ]
       },
       "properties": {
-        "id": "IDFM:490589",
+        "id": "IDFM:490590",
         "name": "Arthur Rimbaud",
         "code": "",
         "territories": [
@@ -946,12 +946,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.4156363060251063,
-          48.999452197947264
+          2.415430709742587,
+          48.999505150254
         ]
       },
       "properties": {
-        "id": "IDFM:490590",
+        "id": "IDFM:490589",
         "name": "Arthur Rimbaud",
         "code": "",
         "territories": [
@@ -1030,12 +1030,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.355384624050566,
-          48.509881166929404
+          2.3556950113064423,
+          48.50996381549992
         ]
       },
       "properties": {
-        "id": "IDFM:492713",
+        "id": "IDFM:492714",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1051,12 +1051,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3556950113064423,
-          48.50996381549992
+          2.355384624050566,
+          48.509881166929404
         ]
       },
       "properties": {
-        "id": "IDFM:492714",
+        "id": "IDFM:492713",
         "name": "Aubin",
         "code": "",
         "territories": [
@@ -1504,12 +1504,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.35110366875004,
-          48.49476223815476
+          2.3511846194541812,
+          48.49587821569317
         ]
       },
       "properties": {
-        "id": "IDFM:492344",
+        "id": "IDFM:492341",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1527,12 +1527,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3511846194541812,
-          48.49587821569317
+          2.35110366875004,
+          48.49476223815476
         ]
       },
       "properties": {
-        "id": "IDFM:492341",
+        "id": "IDFM:492344",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1577,6 +1577,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.5254716083202715,
+          48.98935291388587
+        ]
+      },
+      "properties": {
+        "id": "IDFM:39188",
+        "name": "Aéroville - Belle Borne",
+        "code": "",
+        "territories": [
+          "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.525456302607451,
           48.98953269875869
         ]
@@ -1595,27 +1616,6 @@
           "TàD",
           "TàD",
           "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.5254716083202715,
-          48.98935291388587
-        ]
-      },
-      "properties": {
-        "id": "IDFM:39188",
-        "name": "Aéroville - Belle Borne",
-        "code": "",
-        "territories": [
-          "TàD Roissy Sud"
-        ],
-        "routes": [
           "TàD"
         ]
       }
@@ -2515,12 +2515,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2347535068132043,
-          48.36941888102555
+          2.2347118230633356,
+          48.36949958700552
         ]
       },
       "properties": {
-        "id": "IDFM:485629",
+        "id": "IDFM:485632",
         "name": "Bois Herpin",
         "code": "",
         "territories": [
@@ -2536,12 +2536,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2347118230633356,
-          48.36949958700552
+          2.2347535068132043,
+          48.36941888102555
         ]
       },
       "properties": {
-        "id": "IDFM:485632",
+        "id": "IDFM:485629",
         "name": "Bois Herpin",
         "code": "",
         "territories": [
@@ -2834,12 +2834,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.377504332975651,
-          48.39490650888562
+          2.3773295713967952,
+          48.3948336158175
         ]
       },
       "properties": {
-        "id": "IDFM:485703",
+        "id": "IDFM:485701",
         "name": "Boulevard des Alliés",
         "code": "",
         "territories": [
@@ -2855,12 +2855,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3773295713967952,
-          48.3948336158175
+          2.377504332975651,
+          48.39490650888562
         ]
       },
       "properties": {
-        "id": "IDFM:485701",
+        "id": "IDFM:485703",
         "name": "Boulevard des Alliés",
         "code": "",
         "territories": [
@@ -4254,27 +4254,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.787711092139121,
-          49.07539040560065
-        ]
-      },
-      "properties": {
-        "id": "IDFM:423536",
-        "name": "Centre Commercial",
-        "code": "",
-        "territories": [
-          "TàD Roissy Saint-Pathus"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.5281787012889376,
           49.1005291149285
         ]
@@ -4365,6 +4344,27 @@
       },
       "properties": {
         "id": "IDFM:423652",
+        "name": "Centre Commercial",
+        "code": "",
+        "territories": [
+          "TàD Roissy Saint-Pathus"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.787711092139121,
+          49.07539040560065
+        ]
+      },
+      "properties": {
+        "id": "IDFM:423536",
         "name": "Centre Commercial",
         "code": "",
         "territories": [
@@ -4902,12 +4902,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.9340447284500755,
-          48.98700383598383
+          1.933264898185297,
+          48.98705086231835
         ]
       },
       "properties": {
-        "id": "IDFM:486511",
+        "id": "IDFM:32738",
         "name": "Centre Hospitalier - Accueil",
         "code": "",
         "territories": [
@@ -4923,12 +4923,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.933264898185297,
-          48.98705086231835
+          1.9340447284500755,
+          48.98700383598383
         ]
       },
       "properties": {
-        "id": "IDFM:32738",
+        "id": "IDFM:486511",
         "name": "Centre Hospitalier - Accueil",
         "code": "",
         "territories": [
@@ -5158,16 +5158,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9073589009019782,
-          48.959484067549255
+          2.978262242542781,
+          48.39852684341316
         ]
       },
       "properties": {
-        "id": "IDFM:485770",
+        "id": "IDFM:15791",
         "name": "CFA",
         "code": "",
         "territories": [
-          "TàD ZI Poincy"
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -5200,16 +5200,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.978262242542781,
-          48.39852684341316
+          2.9073589009019782,
+          48.959484067549255
         ]
       },
       "properties": {
-        "id": "IDFM:15791",
+        "id": "IDFM:485770",
         "name": "CFA",
         "code": "",
         "territories": [
-          "TàD Montereau Nord"
+          "TàD ZI Poincy"
         ],
         "routes": [
           "TàD"
@@ -5739,12 +5739,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.073480176354592,
-          48.65244764413527
+          2.0746035383497685,
+          48.65264527648071
         ]
       },
       "properties": {
-        "id": "IDFM:492932",
+        "id": "IDFM:492931",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -5802,12 +5802,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.0746035383497685,
-          48.65264527648071
+          2.073480176354592,
+          48.65244764413527
         ]
       },
       "properties": {
-        "id": "IDFM:492931",
+        "id": "IDFM:492932",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -6058,12 +6058,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.263052182007458,
-          48.431407623373154
+          2.2621202002224443,
+          48.431347850368915
         ]
       },
       "properties": {
-        "id": "IDFM:485626",
+        "id": "IDFM:485677",
         "name": "Chemin Papillon",
         "code": "",
         "territories": [
@@ -6079,12 +6079,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2621202002224443,
-          48.431347850368915
+          2.263052182007458,
+          48.431407623373154
         ]
       },
       "properties": {
-        "id": "IDFM:485677",
+        "id": "IDFM:485626",
         "name": "Chemin Papillon",
         "code": "",
         "territories": [
@@ -10031,12 +10031,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.232095530636246,
-          48.3396654693957
+          2.2321972081706996,
+          48.339171269218035
         ]
       },
       "properties": {
-        "id": "IDFM:485687",
+        "id": "IDFM:485684",
         "name": "Ezerville",
         "code": "",
         "territories": [
@@ -10052,12 +10052,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2321972081706996,
-          48.339171269218035
+          2.232095530636246,
+          48.3396654693957
         ]
       },
       "properties": {
-        "id": "IDFM:485684",
+        "id": "IDFM:485687",
         "name": "Ezerville",
         "code": "",
         "territories": [
@@ -13167,12 +13167,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.157245773398518,
-          48.918482664551014
+          3.1573963583361544,
+          48.9186443357777
         ]
       },
       "properties": {
-        "id": "IDFM:10715",
+        "id": "IDFM:10716",
         "name": "Gouffre du Biercy",
         "code": "",
         "territories": [
@@ -13188,12 +13188,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.1573963583361544,
-          48.9186443357777
+          3.157245773398518,
+          48.918482664551014
         ]
       },
       "properties": {
-        "id": "IDFM:10716",
+        "id": "IDFM:10715",
         "name": "Gouffre du Biercy",
         "code": "",
         "territories": [
@@ -19279,12 +19279,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5141461930488807,
-          48.9511436707861
+          2.5134747382647786,
+          48.95140173326391
         ]
       },
       "properties": {
-        "id": "IDFM:490961",
+        "id": "IDFM:39010",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -19300,12 +19300,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5134747382647786,
-          48.95140173326391
+          2.5141461930488807,
+          48.9511436707861
         ]
       },
       "properties": {
-        "id": "IDFM:39010",
+        "id": "IDFM:490961",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -21485,12 +21485,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.793839151606571,
-          49.07281154666793
+          2.7923183220784273,
+          49.07324051650285
         ]
       },
       "properties": {
-        "id": "IDFM:423535",
+        "id": "IDFM:38374",
         "name": "Les Écoles",
         "code": "",
         "territories": [
@@ -21506,12 +21506,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.7923183220784273,
-          49.07324051650285
+          2.793839151606571,
+          49.07281154666793
         ]
       },
       "properties": {
-        "id": "IDFM:38374",
+        "id": "IDFM:423535",
         "name": "Les Écoles",
         "code": "",
         "territories": [
@@ -23234,27 +23234,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.366623255612802,
-          48.55128715634199
-        ]
-      },
-      "properties": {
-        "id": "IDFM:477381",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD 4301/4530"
-        ],
-        "routes": [
-          "TàD 4301"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.9154945419766394,
           48.558080041480785
         ]
@@ -23268,6 +23247,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.366623255612802,
+          48.55128715634199
+        ]
+      },
+      "properties": {
+        "id": "IDFM:477381",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD 4301/4530"
+        ],
+        "routes": [
+          "TàD 4301"
         ]
       }
     },
@@ -23819,6 +23819,31 @@
           "TàD ZI Poincy"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.664845469683524,
+          48.914798740908296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:493049",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassin Chellois",
+          "TàD Desserte Hôpital",
+          "TàD Dimanche"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -24453,31 +24478,6 @@
         ],
         "routes": [
           "TàD 4595"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.664845469683524,
-          48.914798740908296
-        ]
-      },
-      "properties": {
-        "id": "IDFM:493049",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Bassin Chellois",
-          "TàD Desserte Hôpital",
-          "TàD Dimanche"
-        ],
-        "routes": [
-          "TàD",
-          "TàD",
-          "TàD"
         ]
       }
     },
@@ -27250,12 +27250,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9164942056509284,
-          48.9597605481898
+          2.916644290636829,
+          48.95984158388009
         ]
       },
       "properties": {
-        "id": "IDFM:485748",
+        "id": "IDFM:485746",
         "name": "Niepce",
         "code": "",
         "territories": [
@@ -27271,12 +27271,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.916644290636829,
-          48.95984158388009
+          2.9164942056509284,
+          48.9597605481898
         ]
       },
       "properties": {
-        "id": "IDFM:485746",
+        "id": "IDFM:485748",
         "name": "Niepce",
         "code": "",
         "territories": [
@@ -30996,12 +30996,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5539135831880837,
-          48.98371596505874
+          2.554067645453785,
+          48.98327591502763
         ]
       },
       "properties": {
-        "id": "IDFM:490594",
+        "id": "IDFM:39248",
         "name": "Poste",
         "code": "",
         "territories": [
@@ -31017,12 +31017,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.554067645453785,
-          48.98327591502763
+          2.5539135831880837,
+          48.98371596505874
         ]
       },
       "properties": {
-        "id": "IDFM:39248",
+        "id": "IDFM:490594",
         "name": "Poste",
         "code": "",
         "territories": [
@@ -36791,12 +36791,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.1507252022821275,
-          48.93134606008105
+          3.1505693371555488,
+          48.93125183357662
         ]
       },
       "properties": {
-        "id": "IDFM:10718",
+        "id": "IDFM:10717",
         "name": "Vanry",
         "code": "",
         "territories": [
@@ -36812,12 +36812,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.1505693371555488,
-          48.93125183357662
+          3.1507252022821275,
+          48.93134606008105
         ]
       },
       "properties": {
-        "id": "IDFM:10717",
+        "id": "IDFM:10718",
         "name": "Vanry",
         "code": "",
         "territories": [
@@ -39313,27 +39313,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490510",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.0218456550263784,
           49.14261452939631
         ]
@@ -39365,6 +39344,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
         ],
         "routes": [
           "TàD"

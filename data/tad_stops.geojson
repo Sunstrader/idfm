@@ -69,6 +69,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.353289979116088,
+          48.44873402684181
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37686",
+        "name": "4 Chemins",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4091091015191943,
           48.97613898109351
         ]
@@ -1122,6 +1143,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1238203222745478,
+          48.478918599058474
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9864",
+        "name": "Avenue de Champabon",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6959817519926563,
           49.033876909242245
         ]
@@ -1159,6 +1201,50 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.29509133171684,
+          48.5507094808944
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9772",
+        "name": "Avenue de la Voulzie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2953902256589624,
+          48.550852668780664
+        ]
+      },
+      "properties": {
+        "id": "IDFM:470585",
+        "name": "Avenue de la Voulzie",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -1420,12 +1506,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.35110366875004,
-          48.49476223815476
+          3.226380809149167,
+          48.39973420934568
         ]
       },
       "properties": {
-        "id": "IDFM:492344",
+        "id": "IDFM:7102",
+        "name": "Avigny",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3511846194541812,
+          48.49587821569317
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492341",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1443,12 +1550,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3511846194541812,
-          48.49587821569317
+          2.35110366875004,
+          48.49476223815476
         ]
       },
       "properties": {
-        "id": "IDFM:492341",
+        "id": "IDFM:492344",
         "name": "Aérodrome",
         "code": "",
         "territories": [
@@ -1583,6 +1690,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4512248007662656,
+          48.73206315325054
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497740",
+        "name": "Baleine",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.8978524012993696,
           48.96488652470696
         ]
@@ -1593,6 +1723,50 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.192338636072888,
+          48.67785905737115
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9669",
+        "name": "Bannost",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.339671654495635,
+          48.4005524046271
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7096",
+        "name": "Bas",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -1688,6 +1862,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.403728498556443,
+          48.615499287239544
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9622",
+        "name": "Beauchery",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5146072661262653,
           49.102147484750645
         ]
@@ -1741,6 +1938,29 @@
         "territories": [
           "TàD Goêle",
           "TàD Roissy Othis"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2466872755103195,
+          48.661811370154346
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9673",
+        "name": "Beauregard",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
         ],
         "routes": [
           "TàD",
@@ -2053,6 +2273,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1103586349153978,
+          48.49248888224626
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425328",
+        "name": "Bescherelles",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2428799279638554,
+          48.67818057236437
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425505",
+        "name": "Bezalles",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.020719667846161,
           48.420550570833974
         ]
@@ -2189,6 +2453,48 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3864060057296776,
+          48.50542375908583
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10310",
+        "name": "Blunay Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.351060154496709,
+          48.61285070485202
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497745",
+        "name": "Bohaire",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -2536,6 +2842,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.431001632537022,
+          48.599617000559135
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9623",
+        "name": "Bonsac",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0810170398157846,
           48.361461533907296
         ]
@@ -2708,6 +3037,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2510702445569364,
+          48.466024185601015
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7145",
+        "name": "Boulangerie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.493115293920907,
           48.529808798591695
         ]
@@ -2792,6 +3142,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2746128755899506,
+          48.41518746691938
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7129",
+        "name": "Boulodrome",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0690055299364887,
           48.54982314779415
         ]
@@ -2855,6 +3226,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4383660839659957,
+          48.695233717791815
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9651",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4597762043645424,
+          48.54195575468826
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9630",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3579850231865525,
+          48.67926673876744
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9621",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4061775746097624,
+          48.64964524371858
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9664",
+        "name": "Bourg",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0688159608132337,
           48.54991321326158
         ]
@@ -2867,6 +3330,29 @@
           "TàD Nangis / Saint-Just"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3647855901477697,
+          48.61048868782788
+        ]
+      },
+      "properties": {
+        "id": "IDFM:463817",
+        "name": "Boôlot",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -2909,6 +3395,29 @@
           "TàD Goêle"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3916617461512395,
+          48.67086772394155
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9661",
+        "name": "Brantilly",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -3015,6 +3524,27 @@
         ],
         "routes": [
           "TàD 4592"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3355769626931786,
+          48.399777140483565
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7097",
+        "name": "Briotte",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -3157,6 +3687,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.298045352673791,
+          48.6460789467248
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497724",
+        "name": "Bâle",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6120258566219663,
           48.94994465803405
         ]
@@ -3188,6 +3741,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Goussainville"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2944116601584237,
+          48.51171456201373
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10326",
+        "name": "Café Pressoir",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -3576,6 +4150,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1119518724096964,
+          48.439940803432606
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425331",
+        "name": "Carrefour Gratteloup",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2433607655365555,
+          48.413744281973585
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497718",
+        "name": "Carrefour Market",
+        "code": "",
+        "territories": [
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3067826470659094,
           48.65917830116816
         ]
@@ -3589,6 +4207,27 @@
         ],
         "routes": [
           "TàD 4592"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1964670512680775,
+          48.50777873908707
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9759",
+        "name": "Carrouges",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -3653,6 +4292,27 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.283500418530095,
+          48.53954708391927
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9751",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -4065,6 +4725,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.417687455325715,
+          48.49806711910786
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10308",
+        "name": "Centre",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6395029933203125,
           49.03372064980306
         ]
@@ -4390,6 +5071,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.953609622444333,
+          48.36413422499276
+        ]
+      },
+      "properties": {
+        "id": "IDFM:494293",
+        "name": "Centre Commercial Bréau",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.953609741423807,
           48.363999272211
         ]
@@ -4515,6 +5217,31 @@
           "TàD Sud Meulan - Les Mureaux"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2929635766940866,
+          48.548195966238254
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9844",
+        "name": "Centre Commercial Val du Châtel",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -5074,6 +5801,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3451888680006903,
+          48.69348900426505
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9628",
+        "name": "Cerneux",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.978262242542781,
           48.39852684341316
         ]
@@ -5151,6 +5901,27 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0923503650733566,
+          48.480449581985035
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9741",
+        "name": "Chalautre la Reposte",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -5244,6 +6015,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.405535809513608,
+          48.66842872248427
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425282",
+        "name": "Champcouelle",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.436817861476882,
           48.555742324518405
         ]
@@ -5282,6 +6076,29 @@
         "routes": [
           "TàD 4308",
           "TàD 4318"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4208416334657414,
+          48.62300498665886
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497751",
+        "name": "Chantaloup",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -5655,12 +6472,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.073480176354592,
-          48.65244764413527
+          2.0746035383497685,
+          48.65264527648071
         ]
       },
       "properties": {
-        "id": "IDFM:492932",
+        "id": "IDFM:492931",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -5718,12 +6535,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.0746035383497685,
-          48.65264527648071
+          2.073480176354592,
+          48.65244764413527
         ]
       },
       "properties": {
-        "id": "IDFM:492931",
+        "id": "IDFM:492932",
         "name": "Chaumusson",
         "code": "",
         "territories": [
@@ -6112,6 +6929,29 @@
           "TàD Roissy Sud"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4248789165887716,
+          48.587153432517184
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425297",
+        "name": "Chennetron",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -6637,6 +7477,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0967037300906637,
+          48.41968528853876
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425308",
+        "name": "Châtenay",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.452262017907947,
           48.99047081624333
         ]
@@ -6818,6 +7679,48 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2529242572573134,
+          48.387535018409
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7101",
+        "name": "Cimetière",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.235523810960335,
+          48.41099815648222
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7117",
+        "name": "Cimetière",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -7225,10 +8128,12 @@
         "name": "Clinique - Patton",
         "code": "",
         "territories": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD Balade en Provinois"
         ],
         "routes": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD"
         ]
       }
     },
@@ -7468,6 +8373,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3577386847348922,
+          48.649215829475665
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9618",
+        "name": "Coeffrin",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4245132095743878,
           49.10736968387655
         ]
@@ -7680,6 +8608,27 @@
         ],
         "routes": [
           "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1414089175294997,
+          48.47837718676429
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9738",
+        "name": "Collège du Montois",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -8309,6 +9258,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2157739354966086,
+          48.62331015669363
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425500",
+        "name": "Combles",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.031258477645852,
           48.908211982635116
         ]
@@ -8485,6 +9455,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3293695297032695,
+          48.6754904923455
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425299",
+        "name": "Corberon",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3704130745802177,
+          48.58720047121326
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9637",
+        "name": "Cormeron",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0036119714393053,
           48.27133754380186
         ]
@@ -8495,6 +9511,27 @@
         "code": "",
         "territories": [
           "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3760736297396368,
+          48.455888096871405
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7123",
+        "name": "Corps de Garde",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -8569,6 +9606,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3446846578068925,
+          48.66029100948156
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492240",
+        "name": "Couperdrix",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.147897375039891,
           48.93715429830147
         ]
@@ -8611,6 +9671,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.28849563387539,
+          48.634939713575015
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9635",
+        "name": "Courchamp",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.609130234130797,
           48.939189100553435
         ]
@@ -8621,6 +9704,69 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1416824418003504,
+          48.57471224830788
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10030",
+        "name": "Courtevroust",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2230425680179966,
+          48.5332259459974
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425535",
+        "name": "Courton le Bas",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.232934146941025,
+          48.53408855818228
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9755",
+        "name": "Courton le Haut",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -8665,6 +9811,27 @@
         "code": "",
         "territories": [
           "TàD Montereau Centre"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.217296256408883,
+          48.460513149195144
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7139",
+        "name": "Couture",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -9133,6 +10300,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.161662398362181,
+          48.46017012186456
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10023",
+        "name": "Cutrelles",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.107578214100313,
           48.69261068517931
         ]
@@ -9326,6 +10514,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2914414291112624,
+          48.69601599839699
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9679",
+        "name": "D204",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9157917992559863,
           48.96343792733219
         ]
@@ -9419,10 +10630,12 @@
         "name": "Delort",
         "code": "",
         "territories": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD Balade en Provinois"
         ],
         "routes": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD"
         ]
       }
     },
@@ -9748,6 +10961,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1072460471219436,
+          48.39328027475977
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7172",
+        "name": "Ecluse",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3417338029549373,
+          48.6575290958664
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425271",
+        "name": "Ecoublay",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.471590558833608,
+          48.61136393548789
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492237",
+        "name": "Ecury",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0841654903700455,
+          48.47294393244893
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9742",
+        "name": "EDF",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9042050500778,
           48.38082964273004
         ]
@@ -9758,6 +11059,27 @@
         "code": "",
         "territories": [
           "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3009752090419777,
+          48.54422686993389
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497733",
+        "name": "EHPAD Rosa Gallica",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -10136,6 +11458,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2971647134944955,
+          48.5412049105247
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425555",
+        "name": "Ferme Hennepont",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2941500878529277,
+          48.477134515733106
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7153",
+        "name": "Flamboin 4 Chemins",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.624608741764066,
           48.884517033861265
         ]
@@ -10312,6 +11676,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.515334334172901,
+          48.61644489928784
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9647",
+        "name": "Fontaine Montaiguillon",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.268631470239304,
+          48.69919064590653
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9671",
+        "name": "Fortail",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.376122284856533,
+          48.97812115391307
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492397",
+        "name": "Forum des Cholettes",
+        "code": "",
+        "territories": [
+          "TàD Roissy Sarcelles"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3762598589195094,
           48.97804093698447
         ]
@@ -10333,16 +11764,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.376122284856533,
-          48.97812115391307
+          3.4702276153637874,
+          48.55173823429844
         ]
       },
       "properties": {
-        "id": "IDFM:492397",
-        "name": "Forum des Cholettes",
+        "id": "IDFM:9631",
+        "name": "Fouchères",
         "code": "",
         "territories": [
-          "TàD Roissy Sarcelles"
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.293773779719132,
+          48.48242516658981
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7151",
+        "name": "Foyer",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -10956,12 +12410,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.371021173277814,
-          48.532572031826476
+          2.3704280360829735,
+          48.53233499714854
         ]
       },
       "properties": {
-        "id": "IDFM:492899",
+        "id": "IDFM:492898",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -10977,12 +12431,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3704280360829735,
-          48.53233499714854
+          2.371021173277814,
+          48.532572031826476
         ]
       },
       "properties": {
-        "id": "IDFM:492898",
+        "id": "IDFM:492899",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -11711,6 +13165,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2507392467636214,
+          48.512858249650584
+        ]
+      },
+      "properties": {
+        "id": "IDFM:480829",
+        "name": "Gare de Longueville",
+        "code": "",
+        "territories": [
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.50140877169012,
           49.04923219278951
         ]
@@ -12420,6 +13897,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2954284380707315,
+          48.47347890425524
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10321",
+        "name": "Gare Flamboin",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.479622257877538,
           48.40042789208023
         ]
@@ -12466,6 +13964,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.299479176890891,
+          48.560884965578936
+        ]
+      },
+      "properties": {
+        "id": "IDFM:426317",
+        "name": "Gare Routière",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.759994030226735,
           48.97230957976792
         ]
@@ -12500,6 +14023,33 @@
           "TàD Nangis / Saint-Just"
         ],
         "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.302261490093148,
+          48.55584595400529
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9752",
+        "name": "Gare SNCF Quai 1",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Bassée",
+          "TàD Gare de Provins",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
           "TàD",
           "TàD"
         ]
@@ -12714,6 +14264,27 @@
         ],
         "routes": [
           "TàD 4305"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1340500693758093,
+          48.473797710717925
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425351",
+        "name": "Gendarmerie",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -12978,6 +14549,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3158572440908194,
+          48.61278736873515
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9667",
+        "name": "Gimbrois",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9509437538329095,
           48.54446268754925
         ]
@@ -12990,6 +14584,29 @@
           "TàD Nangis / La-Chapelle-Rablais"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3443483062850303,
+          48.67313652914698
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425272",
+        "name": "Gondelot",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -13104,6 +14721,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.288661517400865,
+          48.57643445696986
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9689",
+        "name": "Grand Fleigny",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.96907084265221,
           48.36028861028292
         ]
@@ -13159,6 +14799,48 @@
         ],
         "routes": [
           "TàD 4342"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.207295670797237,
+          48.699151102545244
+        ]
+      },
+      "properties": {
+        "id": "IDFM:494287",
+        "name": "Grand Frétoy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.25906955495795,
+          48.42855526116972
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37691",
+        "name": "Grand Peugny",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -13336,6 +15018,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1901517493645306,
+          48.397656638317486
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7111",
+        "name": "Grande Rue",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -14031,6 +15734,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.131217180411787,
+          48.477120436332115
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9737",
+        "name": "Haussonville",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2926239102927646,
+          48.487339867535006
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37693",
+        "name": "Haut",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.363278177522366,
           48.5533743204745
         ]
@@ -14602,6 +16347,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.303317720334162,
+          48.5463528893336
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9777",
+        "name": "Hôpital Léon Binet",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.2694115570342337,
           48.99971217882621
         ]
@@ -15043,12 +16813,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5766363875172535,
-          48.94989685043364
+          2.576392023278536,
+          48.949725128405206
         ]
       },
       "properties": {
-        "id": "IDFM:490578",
+        "id": "IDFM:490577",
         "name": "Jean Guimier",
         "code": "",
         "territories": [
@@ -15064,12 +16834,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.576392023278536,
-          48.949725128405206
+          2.5766363875172535,
+          48.94989685043364
         ]
       },
       "properties": {
-        "id": "IDFM:490577",
+        "id": "IDFM:490578",
         "name": "Jean Guimier",
         "code": "",
         "territories": [
@@ -15406,6 +17176,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.4303567992386688,
+          48.99682529476417
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490645",
+        "name": "Jules Ferry",
+        "code": "",
+        "territories": [
+          "TàD Roissy Villiers-le-Bel"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.1936228737386005,
           48.79748841581844
         ]
@@ -15440,27 +17231,6 @@
         ],
         "routes": [
           "TàD 6131"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.4303567992386688,
-          48.99682529476417
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490645",
-        "name": "Jules Ferry",
-        "code": "",
-        "territories": [
-          "TàD Roissy Villiers-le-Bel"
-        ],
-        "routes": [
-          "TàD"
         ]
       }
     },
@@ -15847,6 +17617,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2457703559035695,
+          48.41045556485559
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425332",
+        "name": "La Borne Blanche",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9206830442983214,
           48.97102177115484
         ]
@@ -16099,6 +17890,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.221069497109008,
+          48.66280608485701
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497754",
+        "name": "La Conquillie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.674705364690025,
           49.055275388936856
         ]
@@ -16164,12 +17978,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3438500612206283,
-          48.51197711483903
+          2.3439575846093277,
+          48.51204068144472
         ]
       },
       "properties": {
-        "id": "IDFM:492896",
+        "id": "IDFM:11853",
         "name": "La Croix Boissée",
         "code": "",
         "territories": [
@@ -16185,12 +17999,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3439575846093277,
-          48.51204068144472
+          2.3438500612206283,
+          48.51197711483903
         ]
       },
       "properties": {
-        "id": "IDFM:11853",
+        "id": "IDFM:492896",
         "name": "La Croix Boissée",
         "code": "",
         "territories": [
@@ -16405,6 +18219,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2222168787181493,
+          48.42786530825225
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7170",
+        "name": "La Goujonne",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -17119,6 +18954,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.425392086215206,
+          48.58188926831911
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9625",
+        "name": "La Pistolette",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.353723914459495,
+          48.53727191092672
+        ]
+      },
+      "properties": {
+        "id": "IDFM:424874",
+        "name": "La Poste",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.4309670338358496,
           48.56293804493248
         ]
@@ -17198,6 +19077,29 @@
           "TàD Roissy Fosses"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.473133016122962,
+          48.59290837580327
+        ]
+      },
+      "properties": {
+        "id": "IDFM:419997",
+        "name": "La Queue aux Bois",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -17349,6 +19251,29 @@
           "TàD Montereau Sud"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3819515344357143,
+          48.57601865941069
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497729",
+        "name": "La Sole",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -17603,6 +19528,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.166593494203308,
+          48.53932755523885
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9801",
+        "name": "Landoy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -17971,6 +19917,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.310671822149856,
+          48.67165496180327
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497731",
+        "name": "Le Bois des Marêts",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3045872364162197,
           48.643540918895724
         ]
@@ -18141,6 +20108,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.351475647346744,
+          48.69899330407851
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9629",
+        "name": "Le Chanoy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1925286123583096,
+          48.574514906991936
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9680",
+        "name": "Le Chanoy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.535390864969876,
           48.9542853564288
         ]
@@ -18172,6 +20183,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.124384019074234,
+          48.68826609568703
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9699",
+        "name": "Le Corbier",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -18502,6 +20534,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3549420542177457,
+          48.593157563454525
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497748",
+        "name": "Le Houssay",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.93414363264466,
           48.556013865193265
         ]
@@ -18577,6 +20632,50 @@
           "TàD Montereau Nord"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2638275009708413,
+          48.54426111173896
+        ]
+      },
+      "properties": {
+        "id": "IDFM:36203",
+        "name": "Le Mez de la Madeleine",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.202940526362999,
+          48.707838231116604
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497727",
+        "name": "Le Montcel",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -18796,6 +20895,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1225678502799505,
+          48.64370817412712
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9683",
+        "name": "Le Petit Paris RD90",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0740750828764667,
           48.41711958462904
         ]
@@ -18805,9 +20925,11 @@
         "name": "Le Plessis",
         "code": "",
         "territories": [
-          "TàD Montereau Nord"
+          "TàD Montereau Nord",
+          "TàD Montois"
         ],
         "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -18827,6 +20949,27 @@
         "code": "",
         "territories": [
           "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3366713876452447,
+          48.46042356250653
+        ]
+      },
+      "properties": {
+        "id": "IDFM:19673",
+        "name": "Le Port Montain",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -19090,6 +21233,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2527703931064464,
+          48.467936767933736
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7147",
+        "name": "Le Verger",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.1904816034495416,
           48.78322034890337
         ]
@@ -19103,6 +21267,27 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1481156363331206,
+          48.48637550244556
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9747",
+        "name": "Le Villé",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -19470,6 +21655,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.210653393875515,
+          48.62872533776308
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425557",
+        "name": "Les Bordes",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9854716836811646,
           48.367561215004805
         ]
@@ -19575,6 +21781,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.357148738010543,
+          48.483232085235976
+        ]
+      },
+      "properties": {
+        "id": "IDFM:424875",
+        "name": "Les Chaises",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.453399564168542,
+          48.548700057084616
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9632",
+        "name": "Les Chaises",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.0449451051441123,
           48.26854884028312
         ]
@@ -19585,6 +21835,27 @@
         "code": "",
         "territories": [
           "TàD Montereau Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.17171267928774,
+          48.642325237499506
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9676",
+        "name": "Les Chapelles Hautes",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -19705,12 +21976,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.714526937516877,
-          49.058523663490014
+          2.714280021688436,
+          49.05863996704197
         ]
       },
       "properties": {
-        "id": "IDFM:487485",
+        "id": "IDFM:480897",
         "name": "Les Chênes",
         "code": "",
         "territories": [
@@ -19726,12 +21997,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.714280021688436,
-          49.05863996704197
+          2.714526937516877,
+          49.058523663490014
         ]
       },
       "properties": {
-        "id": "IDFM:480897",
+        "id": "IDFM:487485",
         "name": "Les Chênes",
         "code": "",
         "territories": [
@@ -20114,6 +22385,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.230528968130445,
+          48.498442736040246
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9763",
+        "name": "Les Frelons",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7894838202166756,
           49.08373750960008
         ]
@@ -20166,6 +22458,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.290323441893311,
+          48.53630116210387
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10015",
+        "name": "Les Hauts de Rougements",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -20294,6 +22607,29 @@
           "TàD Montereau Sud"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3154285751532377,
+          48.667729757536186
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425509",
+        "name": "Les Marêts",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -20618,6 +22954,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.116655386635648,
+          48.64010715749838
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9684",
+        "name": "Les Orbies",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7909296282002263,
           49.081627068682245
         ]
@@ -20779,6 +23136,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.250519976764368,
+          48.503799838139805
+        ]
+      },
+      "properties": {
+        "id": "IDFM:19680",
+        "name": "Les Praillons",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -21191,6 +23569,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4081979287366546,
+          48.64760548118354
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9663",
+        "name": "Les Tournelles",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.692583931225152,
           49.03956005123006
         ]
@@ -21359,6 +23760,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.143275076634556,
+          48.53747784624209
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9802",
+        "name": "Leudon",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.288420499438631,
           48.628585245662876
         ]
@@ -21421,6 +23843,27 @@
         "routes": [
           "TàD",
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1972829616954397,
+          48.479934804677114
+        ]
+      },
+      "properties": {
+        "id": "IDFM:415692",
+        "name": "Liberté",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -21774,6 +24217,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4042412482802584,
+          48.64501042871025
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497759",
+        "name": "Lotissement",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9223550831768996,
           48.55563793784833
         ]
@@ -21807,6 +24273,29 @@
           "TàD Nangis / La-Chapelle-Rablais"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4445116468299863,
+          48.69573266126794
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9652",
+        "name": "Lotissement",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -21850,6 +24339,29 @@
         ],
         "routes": [
           "TàD 4305"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.479641251119134,
+          48.62540030950635
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9649",
+        "name": "Louan",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -21997,6 +24509,29 @@
         ],
         "routes": [
           "TàD 4591"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.380912559718827,
+          48.591602052407545
+        ]
+      },
+      "properties": {
+        "id": "IDFM:461813",
+        "name": "Lunay",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -22584,6 +25119,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.232215606436654,
+          48.4146392909004
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497720",
+        "name": "Magasin bi1",
+        "code": "",
+        "territories": [
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.239581492126916,
+          48.41476858655735
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497722",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée",
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2569082186392606,
+          48.52840783816306
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497737",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3270799681203056,
           49.02740806452239
         ]
@@ -22596,6 +25198,50 @@
           "TàD Eaubonne Domont"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.173312277071478,
+          48.59253511985051
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425552",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.226214139428903,
+          48.684419644070125
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425506",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -22791,6 +25437,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4282326067774123,
+          48.73533184168152
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425280",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3485085392667058,
+          48.42514149002774
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37678",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3100901785734185,
+          48.40632833377451
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37682",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.678120276744317,
           49.05393584278329
         ]
@@ -22950,6 +25661,48 @@
         "code": "",
         "territories": [
           "TàD Montereau Nord"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1214272595872603,
+          48.427084638652374
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9768",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.200752519463424,
+          48.50970569161808
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9760",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -23282,6 +26035,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.395005529675088,
+          48.41231058956984
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7094",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9338232423803439,
           48.96716323871631
         ]
@@ -23294,6 +26068,29 @@
           "TàD Sud Meulan - Les Mureaux"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1976144171947944,
+          48.704564207415665
+        ]
+      },
+      "properties": {
+        "id": "IDFM:41540",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -23355,6 +26152,27 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2441355367771676,
+          48.42052607871415
+        ]
+      },
+      "properties": {
+        "id": "IDFM:19675",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -23855,6 +26673,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.25410809915466,
+          48.38374485294896
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7100",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.089784113090554,
+          48.38823864996519
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7105",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.325344457491436,
           48.45696874817357
         ]
@@ -23870,6 +26730,27 @@
         "routes": [
           "TàD 4306",
           "TàD 4344"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.147137395097371,
+          48.398086678369665
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7107",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -24064,6 +26945,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2507854319963383,
+          48.48286556529556
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7150",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -24272,6 +27174,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.123168978492221,
+          48.58119595999263
+        ]
+      },
+      "properties": {
+        "id": "IDFM:31722",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.664845469683524,
           48.914798740908296
         ]
@@ -24288,27 +27211,6 @@
         "routes": [
           "TàD",
           "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.123168978492221,
-          48.58119595999263
-        ]
-      },
-      "properties": {
-        "id": "IDFM:31722",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Pays de Limours"
-        ],
-        "routes": [
           "TàD"
         ]
       }
@@ -24482,6 +27384,69 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2324790749674945,
+          48.49865483943604
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497739",
+        "name": "Mairie - École",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3555869902200453,
+          48.410492045393276
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37679",
+        "name": "Mairie - École",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3174118487322857,
+          48.43733801091529
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37688",
+        "name": "Mairie - École",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -25109,6 +28074,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.4254536242580205,
+          48.7146726917433
+        ]
+      },
+      "properties": {
+        "id": "IDFM:482879",
+        "name": "Maisoncelles",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.7972380661157437,
           49.07156752061648
         ]
@@ -25487,6 +28475,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.172484672370766,
+          48.59652122008758
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425286",
+        "name": "Mare du Plessis",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.108253803995219,
           49.1785671946134
         ]
@@ -25612,6 +28621,29 @@
           "TàD Roissy Fosses"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.245861916514891,
+          48.581541016782126
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492230",
+        "name": "Marolles",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -25747,6 +28779,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.312652012868393,
+          48.66213332414566
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9645",
+        "name": "Marêchère",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.2910978221451006,
           48.65133222953892
         ]
@@ -25820,6 +28875,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.390060689888235,
+          48.507175030861674
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10305",
+        "name": "Maulny Centre",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -25907,6 +28983,27 @@
         ],
         "routes": [
           "TàD 3209"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1060526319233985,
+          48.511546142167525
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10038",
+        "name": "Meigneux",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -26114,6 +29211,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2517787819905677,
+          48.47837441033696
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7148",
+        "name": "Meunier",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -26549,6 +29667,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.260157430673152,
+          48.599141439223395
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9686",
+        "name": "Mortery",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2220400680850143,
+          48.70272235708606
+        ]
+      },
+      "properties": {
+        "id": "IDFM:12599",
+        "name": "Moulin de Chassefaim",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3403326603822605,
           48.53004876101246
         ]
@@ -26616,6 +29780,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.282815017381345,
+          48.58325801310682
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9690",
+        "name": "Moulin des Prés",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.345417335106274,
           48.4883706691538
         ]
@@ -26650,6 +29837,27 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.229686790547568,
+          48.4668411486746
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7140",
+        "name": "Moulin Ocle",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -26998,6 +30206,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2816587704464677,
+          48.43374871973373
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7133",
+        "name": "Neuvry",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9083728818016086,
           48.96527591514581
         ]
@@ -27298,6 +30527,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.046525438436189,
+          48.44053326516271
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9748",
+        "name": "Orvilliers",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.118860524531392,
           48.58429020503668
         ]
@@ -27329,6 +30579,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3295470323700926,
+          48.442855718838416
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7127",
+        "name": "Ouinotte",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -27416,6 +30687,27 @@
         ],
         "routes": [
           "TàD 4595"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1971441503649864,
+          48.61231446931372
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9677",
+        "name": "Parc",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -28416,6 +31708,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.251141923781069,
+          48.432926586404456
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7132",
+        "name": "Petit Peugny",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.32349201140133,
           48.53987670700591
         ]
@@ -28773,6 +32086,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.409817733191563,
+          48.55457946500132
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9640",
+        "name": "Pigy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6152765897094086,
           48.94055338451215
         ]
@@ -28794,6 +32130,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.244538134639858,
+          48.701661985918854
+        ]
+      },
+      "properties": {
+        "id": "IDFM:6045",
+        "name": "Place",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.124944570437065,
           48.62348445566039
         ]
@@ -28804,6 +32163,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1815790157602617,
+          48.477656852964486
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9761",
+        "name": "Place",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -28930,6 +32310,48 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2274946567433545,
+          48.46357075262924
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7143",
+        "name": "Place",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1806124868464565,
+          48.46808644319144
+        ]
+      },
+      "properties": {
+        "id": "IDFM:41925",
+        "name": "Place",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -29101,6 +32523,27 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3140624512447605,
+          48.528414519315376
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10307",
+        "name": "Place de l'Escargot",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -29405,6 +32848,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.8767393507854717,
+          49.047550970846814
+        ]
+      },
+      "properties": {
+        "id": "IDFM:488508",
+        "name": "Place de Rueil",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.8768347048893728,
           49.04756984753533
         ]
@@ -29428,27 +32892,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8767393507854717,
-          49.047550970846814
-        ]
-      },
-      "properties": {
-        "id": "IDFM:488508",
-        "name": "Place de Rueil",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.3280357034055963,
           48.47496797930635
         ]
@@ -29462,6 +32905,48 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2360959149242277,
+          48.41501848245915
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425341",
+        "name": "Place des Buttes",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2362436420720604,
+          48.414811267687945
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10029",
+        "name": "Place des Buttes",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -29554,6 +33039,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.298961994358542,
+          48.5119101078709
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497904",
+        "name": "Place Des Tilleuls",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1298414959448113,
+          48.66490121699318
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497900",
+        "name": "Place Du 19 Mai 1962",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.502129363894223,
           49.092475722340446
         ]
@@ -29564,6 +33091,48 @@
         "code": "",
         "territories": [
           "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3003298557718934,
+          48.5640098123104
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9856",
+        "name": "Place du 29e Dragon",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3500968946730683,
+          48.45254894459461
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7125",
+        "name": "Place du Calvaire",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -30089,6 +33658,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3883799601886673,
+          48.41545429878003
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7122",
+        "name": "Place Mérot",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9807354794915764,
           49.143037663636164
         ]
@@ -30249,6 +33839,52 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.406031769060412,
+          48.61161451991339
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9626",
+        "name": "Plessis la Tour",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.399784068970785,
+          48.56263769805031
+        ]
+      },
+      "properties": {
+        "id": "IDFM:482871",
+        "name": "Plessis Pigy",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -30607,6 +34243,27 @@
         "code": "",
         "territories": [
           "TàD Eaubonne Domont"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.04367026613642,
+          48.4866127526586
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9765",
+        "name": "Poste",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -30979,6 +34636,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.433768524573875,
+          48.5587044938715
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425291",
+        "name": "Puits Froux",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.288235969958828,
+          48.50646709234235
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10309",
+        "name": "Puits Godier",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.45340935065673,
+          48.562364437698164
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492225",
+        "name": "Puits Jolly",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.401442826144807,
           49.00840146492465
         ]
@@ -31109,6 +34833,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.9983224057616584,
+          48.47191220575826
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425310",
+        "name": "Ravin de Rumini",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.041050138584292,
           49.172773060038
         ]
@@ -31163,6 +34908,29 @@
           "TàD Vexin Est"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3702231610368973,
+          48.56992080299188
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425300",
+        "name": "Richebourg",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -31266,6 +35034,27 @@
         "code": "",
         "territories": [
           "TàD ZI Poincy"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.177972463230647,
+          48.55528725576464
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9800",
+        "name": "Roger Frisson",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -31499,6 +35288,27 @@
         "code": "",
         "territories": [
           "TàD Pays de Limours"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9933438952420564,
+          48.47067956279606
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9720",
+        "name": "Rond Point",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -31791,6 +35601,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2855302196407594,
+          48.58890061263033
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425516",
+        "name": "Rouillot",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.389967461478303,
           48.42106207962351
         ]
@@ -31912,6 +35745,27 @@
         ],
         "routes": [
           "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2877505214130744,
+          48.55618779293042
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9785",
+        "name": "Route de Bray",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
           "TàD"
         ]
       }
@@ -32645,6 +36499,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.386726902007437,
+          48.58018612540318
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425290",
+        "name": "Rue de la Gare",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9313644226185545,
           48.9638498665514
         ]
@@ -32743,6 +36620,27 @@
         "code": "",
         "territories": [
           "TàD Sud Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.127145114446166,
+          48.667296716827266
+        ]
+      },
+      "properties": {
+        "id": "IDFM:480400",
+        "name": "Rue de Paris",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -33031,6 +36929,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1445683673113125,
+          48.50541532523403
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425556",
+        "name": "Rue des Roses",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.526689276894614,
           48.990679586425124
         ]
@@ -33152,6 +37071,27 @@
         "code": "",
         "territories": [
           "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.237460936411095,
+          48.42101644221802
+        ]
+      },
+      "properties": {
+        "id": "IDFM:19687",
+        "name": "Rue des Tilleuls",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -33651,6 +37591,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1965715586202097,
+          48.51037837554653
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9758",
+        "name": "Rue Grande",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.1808535831685774,
           49.10603784878554
         ]
@@ -33882,6 +37843,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.327861083972739,
+          48.63635803842822
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425283",
+        "name": "Rupéreux",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9543871053622546,
           48.386158645917696
         ]
@@ -33895,9 +37879,11 @@
           "TàD Montereau Est",
           "TàD Montereau Nord",
           "TàD Montereau Ouest",
-          "TàD Montereau Sud"
+          "TàD Montereau Sud",
+          "TàD Montois"
         ],
         "routes": [
+          "TàD",
           "TàD",
           "TàD",
           "TàD",
@@ -34171,6 +38157,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1522612846969658,
+          48.557949641170836
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9799",
+        "name": "Saint Augustin",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3372808775795724,
           48.54110583862575
         ]
@@ -34255,6 +38262,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2267287679751884,
+          48.41463191268258
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7113",
+        "name": "Saint Fiacre",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.212960822437335,
+          48.535484362042965
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9753",
+        "name": "Saint Loup de Naud",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.334074847953489,
+          48.59776958237746
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425276",
+        "name": "Saint Martin des Champs",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5092550888295206,
           48.947122033566984
         ]
@@ -34307,6 +38379,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.207913537557725,
+          48.43770632699291
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7137",
+        "name": "Saint Sauveur",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -34511,6 +38604,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.437470704158683,
+          48.584993889169525
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9627",
+        "name": "Saint-Martin",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9578561965885406,
           48.38990255444124
         ]
@@ -34544,6 +38660,50 @@
           "TàD Montereau Nord"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2540414434793448,
+          48.52933156603378
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483833",
+        "name": "Sainte-Colombe Septveilles / Place du Général de Gaulle",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.288242035665566,
+          48.58396462272048
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425517",
+        "name": "Salle des Fêtes",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -34714,6 +38874,29 @@
           "TàD Nord Meulan - Les Mureaux"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3912821551400367,
+          48.696368881951486
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9659",
+        "name": "Sancy lès Provins",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -34943,6 +39126,69 @@
         "code": "",
         "territories": [
           "TàD Montereau Ouest"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.265846279387093,
+          48.5255905006283
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497902",
+        "name": "Septveilles Le Haut",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.193111626843022,
+          48.46787785365618
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9854",
+        "name": "Servigny",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2278018516674756,
+          48.42524574105594
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7135",
+        "name": "Silo",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
         ],
         "routes": [
           "TàD"
@@ -35695,6 +39941,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2494217649659745,
+          48.4977478701703
+        ]
+      },
+      "properties": {
+        "id": "IDFM:492221",
+        "name": "Tachy",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.3077104666757826,
           48.55842270821394
         ]
@@ -35725,10 +39992,16 @@
         "name": "Tassigny",
         "code": "",
         "territories": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD Balade en Provinois",
+          "TàD Bassée",
+          "TàD Montois"
         ],
         "routes": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD",
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -35884,6 +40157,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1799759956142637,
+          48.48367766808522
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10012",
+        "name": "Thénisy",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3725229240385817,
           48.991105437822675
         ]
@@ -35989,6 +40283,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.400654123652944,
+          48.72608248966232
+        ]
+      },
+      "properties": {
+        "id": "IDFM:479859",
+        "name": "Toulotte",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.365478511010832,
           48.539514440566954
         ]
@@ -36023,6 +40340,27 @@
         ],
         "routes": [
           "TàD 4301"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3639915042268904,
+          48.48259057922217
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7159",
+        "name": "Toury",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -36350,6 +40688,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.043942074063492,
+          48.50415475590584
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9766",
+        "name": "Valjouan",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.6460713810203167,
           48.972926751695994
         ]
@@ -36539,6 +40898,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.3328122296806835,
+          48.42040040393215
+        ]
+      },
+      "properties": {
+        "id": "IDFM:19671",
+        "name": "Vernoy",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.5367493192925297,
           48.98572813692461
         ]
@@ -36570,6 +40950,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2438470051968116,
+          48.5214726114014
+        ]
+      },
+      "properties": {
+        "id": "IDFM:424861",
+        "name": "Viaduc",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -36854,6 +41255,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.238483771134354,
+          48.420051763638945
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37690",
+        "name": "Vieux Pont",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.9124402617538323,
           48.98183680213139
         ]
@@ -36984,6 +41406,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2458908026601887,
+          48.62813609981933
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9694",
+        "name": "Villars",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.28048703392102,
           48.56120666960399
         ]
@@ -36993,10 +41438,12 @@
         "name": "Ville Haute Quai 2",
         "code": "",
         "territories": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD Balade en Provinois"
         ],
         "routes": [
-          "TàD 3209"
+          "TàD 3209",
+          "TàD"
         ]
       }
     },
@@ -37059,6 +41506,52 @@
           "TàD Montereau Sud"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1757113910777925,
+          48.664986344952624
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10451",
+        "name": "Villegagnon",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4679103057149057,
+          48.603318667375376
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9650",
+        "name": "Villegruis",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -37173,6 +41666,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2971859771087444,
+          48.39436880836437
+        ]
+      },
+      "properties": {
+        "id": "IDFM:37683",
+        "name": "Villiers sur Terre",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.01448137012912,
           48.246044615201704
         ]
@@ -37194,6 +41708,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.16804990104351,
+          48.44004555475234
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425347",
+        "name": "Vimpelles",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.704549087641239,
           48.987076991916
         ]
@@ -37204,6 +41739,27 @@
         "code": "",
         "territories": [
           "TàD Goêle"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.184983608773481,
+          48.44549014348035
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425326",
+        "name": "Volangis",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -37246,6 +41802,50 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.333085121514862,
+          48.617004134118496
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425279",
+        "name": "Voulton",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.217629683600048,
+          48.56055566030492
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425512",
+        "name": "Vulaines",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
         ],
         "routes": [
           "TàD"
@@ -38005,6 +42605,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.289717275534541,
+          48.50994491060318
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497906",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1665978895555105,
+          48.510864971879336
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425524",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3268185160437977,
           48.47809183596492
         ]
@@ -38018,6 +42660,29 @@
         ],
         "routes": [
           "TàD 4306"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.387311488890715,
+          48.57673896308625
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9638",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
+          "TàD"
         ]
       }
     },
@@ -38110,6 +42775,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.22844134200898,
+          48.41066114275777
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7115",
+        "name": "École",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.1085266006417824,
           48.58829408611668
         ]
@@ -38120,6 +42806,27 @@
         "code": "",
         "territories": [
           "TàD Nangis / Saint-Just"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1653570349124927,
+          48.43933862514881
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497743",
+        "name": "École / Mairie",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -38185,6 +42892,29 @@
           "TàD Montereau Centre"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.255641884210019,
+          48.621486214854635
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425513",
+        "name": "École de Saint-Hilliers",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -38362,6 +43092,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.2636379492984884,
+          48.536201403556106
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497735",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.188235735029298,
+          48.398325447563096
+        ]
+      },
+      "properties": {
+        "id": "IDFM:497757",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3404859311157433,
           48.4553894744252
         ]
@@ -38490,6 +43262,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1947569245326948,
+          48.61603338055799
+        ]
+      },
+      "properties": {
+        "id": "IDFM:425287",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.089951428933158,
+          48.47026784234617
+        ]
+      },
+      "properties": {
+        "id": "IDFM:415702",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.8865783856050256,
           49.15135688314206
         ]
@@ -38500,6 +43314,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1776062392356463,
+          48.52718540978648
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9743",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Montois"
         ],
         "routes": [
           "TàD"
@@ -38523,6 +43358,29 @@
           "TàD Nangis / Saint-Just"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2826868123237616,
+          48.67005158340879
+        ]
+      },
+      "properties": {
+        "id": "IDFM:9634",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois",
+          "TàD Gare de Provins"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
@@ -38754,6 +43612,27 @@
         "code": "",
         "territories": [
           "TàD Vexin Est"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
         ],
         "routes": [
           "TàD"
@@ -39109,6 +43988,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.1203616947424675,
+          48.39858470537599
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7106",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3484649485457756,
+          48.53680166960457
+        ]
+      },
+      "properties": {
+        "id": "IDFM:10323",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3459674023216377,
+          48.482644447936515
+        ]
+      },
+      "properties": {
+        "id": "IDFM:7156",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.372594731949975,
           48.33536461467048
         ]
@@ -39132,16 +44074,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
+          3.0615206605483953,
+          48.45253649164798
         ]
       },
       "properties": {
-        "id": "IDFM:490510",
+        "id": "IDFM:41924",
         "name": "Église",
         "code": "",
         "territories": [
-          "TàD Nord Meulan - Les Mureaux"
+          "TàD Montois"
         ],
         "routes": [
           "TàD"

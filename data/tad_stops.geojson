@@ -216,12 +216,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.261345135055555,
-          48.402813896122424
+          2.261313058055181,
+          48.40317357568285
         ]
       },
       "properties": {
-        "id": "IDFM:485691",
+        "id": "IDFM:485693",
         "name": "Abribus",
         "code": "",
         "territories": [
@@ -237,12 +237,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.261313058055181,
-          48.40317357568285
+          2.261345135055555,
+          48.402813896122424
         ]
       },
       "properties": {
-        "id": "IDFM:485693",
+        "id": "IDFM:485691",
         "name": "Abribus",
         "code": "",
         "territories": [
@@ -489,6 +489,48 @@
         ],
         "routes": [
           "TàD 6131"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7288016889560986,
+          48.74084662781492
+        ]
+      },
+      "properties": {
+        "id": "IDFM:426282",
+        "name": "Alfred de Vigny",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7282715321242663,
+          48.7408094456114
+        ]
+      },
+      "properties": {
+        "id": "IDFM:21886",
+        "name": "Alfred de Vigny",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -1393,6 +1435,48 @@
         ],
         "routes": [
           "TàD 2429"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7212453891452313,
+          48.73743841161402
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495842",
+        "name": "Avenue des Fresnes",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.722519795578308,
+          48.73815192294144
+        ]
+      },
+      "properties": {
+        "id": "IDFM:486319",
+        "name": "Avenue des Fresnes",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -2737,12 +2821,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2347118230633356,
-          48.36949958700552
+          2.2347535068132043,
+          48.36941888102555
         ]
       },
       "properties": {
-        "id": "IDFM:485632",
+        "id": "IDFM:485629",
         "name": "Bois Herpin",
         "code": "",
         "territories": [
@@ -2758,12 +2842,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2347535068132043,
-          48.36941888102555
+          2.2347118230633356,
+          48.36949958700552
         ]
       },
       "properties": {
-        "id": "IDFM:485629",
+        "id": "IDFM:485632",
         "name": "Bois Herpin",
         "code": "",
         "territories": [
@@ -3100,12 +3184,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3773295713967952,
-          48.3948336158175
+          2.377504332975651,
+          48.39490650888562
         ]
       },
       "properties": {
-        "id": "IDFM:485701",
+        "id": "IDFM:485703",
         "name": "Boulevard des Alliés",
         "code": "",
         "territories": [
@@ -3121,12 +3205,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.377504332975651,
-          48.39490650888562
+          2.3773295713967952,
+          48.3948336158175
         ]
       },
       "properties": {
-        "id": "IDFM:485703",
+        "id": "IDFM:485701",
         "name": "Boulevard des Alliés",
         "code": "",
         "territories": [
@@ -4914,27 +4998,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.274910919674278,
-          48.65164861879798
-        ]
-      },
-      "properties": {
-        "id": "IDFM:483610",
-        "name": "Centre Commercial",
-        "code": "",
-        "territories": [
-          "TàD 4595"
-        ],
-        "routes": [
-          "TàD 4595"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.7884797602140248,
           49.07484328517743
         ]
@@ -4948,6 +5011,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.274910919674278,
+          48.65164861879798
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483610",
+        "name": "Centre Commercial",
+        "code": "",
+        "territories": [
+          "TàD 4595"
+        ],
+        "routes": [
+          "TàD 4595"
         ]
       }
     },
@@ -5824,16 +5908,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.978262242542781,
-          48.39852684341316
+          2.9073589009019782,
+          48.959484067549255
         ]
       },
       "properties": {
-        "id": "IDFM:15791",
+        "id": "IDFM:485770",
         "name": "CFA",
         "code": "",
         "territories": [
-          "TàD Montereau Nord"
+          "TàD ZI Poincy"
         ],
         "routes": [
           "TàD"
@@ -5866,16 +5950,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9073589009019782,
-          48.959484067549255
+          2.978262242542781,
+          48.39852684341316
         ]
       },
       "properties": {
-        "id": "IDFM:485770",
+        "id": "IDFM:15791",
         "name": "CFA",
         "code": "",
         "territories": [
-          "TàD ZI Poincy"
+          "TàD Montereau Nord"
         ],
         "routes": [
           "TàD"
@@ -6791,12 +6875,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2621202002224443,
-          48.431347850368915
+          2.263052182007458,
+          48.431407623373154
         ]
       },
       "properties": {
-        "id": "IDFM:485677",
+        "id": "IDFM:485626",
         "name": "Chemin Papillon",
         "code": "",
         "territories": [
@@ -6812,12 +6896,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.263052182007458,
-          48.431407623373154
+          2.2621202002224443,
+          48.431347850368915
         ]
       },
       "properties": {
-        "id": "IDFM:485626",
+        "id": "IDFM:485677",
         "name": "Chemin Papillon",
         "code": "",
         "territories": [
@@ -7910,6 +7994,48 @@
         ],
         "routes": [
           "TàD 4318"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.729081638524046,
+          48.73930925755127
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495841",
+        "name": "Cité des Troènes",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7294107437924873,
+          48.73877934648212
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16295",
+        "name": "Cité des Troènes",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -10537,12 +10663,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.91565531828294,
-          48.96338387742186
+          2.9157917992559863,
+          48.96343792733219
         ]
       },
       "properties": {
-        "id": "IDFM:485767",
+        "id": "IDFM:485769",
         "name": "Daguerre",
         "code": "",
         "territories": [
@@ -10558,12 +10684,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9157917992559863,
-          48.96343792733219
+          2.91565531828294,
+          48.96338387742186
         ]
       },
       "properties": {
-        "id": "IDFM:485769",
+        "id": "IDFM:485767",
         "name": "Daguerre",
         "code": "",
         "territories": [
@@ -11227,12 +11353,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2321972081706996,
-          48.339171269218035
+          2.232095530636246,
+          48.3396654693957
         ]
       },
       "properties": {
-        "id": "IDFM:485684",
+        "id": "IDFM:485687",
         "name": "Ezerville",
         "code": "",
         "territories": [
@@ -11248,12 +11374,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.232095530636246,
-          48.3396654693957
+          2.2321972081706996,
+          48.339171269218035
         ]
       },
       "properties": {
-        "id": "IDFM:485687",
+        "id": "IDFM:485684",
         "name": "Ezerville",
         "code": "",
         "territories": [
@@ -11850,12 +11976,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.904573264335517,
-          48.95940095177909
+          2.904245409519385,
+          48.959463636996695
         ]
       },
       "properties": {
-        "id": "IDFM:485763",
+        "id": "IDFM:485766",
         "name": "Foyer des jeunes travailleurs",
         "code": "",
         "territories": [
@@ -11871,12 +11997,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.904245409519385,
-          48.959463636996695
+          2.904573264335517,
+          48.95940095177909
         ]
       },
       "properties": {
-        "id": "IDFM:485766",
+        "id": "IDFM:485763",
         "name": "Foyer des jeunes travailleurs",
         "code": "",
         "territories": [
@@ -12051,12 +12177,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9179518804791575,
-          48.961982665841184
+          2.9177870644319706,
+          48.962576047538285
         ]
       },
       "properties": {
-        "id": "IDFM:485762",
+        "id": "IDFM:485759",
         "name": "Frères Lumières",
         "code": "",
         "territories": [
@@ -12072,12 +12198,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9177870644319706,
-          48.962576047538285
+          2.9179518804791575,
+          48.961982665841184
         ]
       },
       "properties": {
-        "id": "IDFM:485759",
+        "id": "IDFM:485762",
         "name": "Frères Lumières",
         "code": "",
         "territories": [
@@ -12410,12 +12536,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3704280360829735,
-          48.53233499714854
+          2.371021173277814,
+          48.532572031826476
         ]
       },
       "properties": {
-        "id": "IDFM:492898",
+        "id": "IDFM:492899",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -12431,12 +12557,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.371021173277814,
-          48.532572031826476
+          2.3704280360829735,
+          48.53233499714854
         ]
       },
       "properties": {
-        "id": "IDFM:492899",
+        "id": "IDFM:492898",
         "name": "Gare de Ballancourt",
         "code": "",
         "territories": [
@@ -12473,6 +12599,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.3786678054612773,
+          48.34217160060337
+        ]
+      },
+      "properties": {
+        "id": "IDFM:485221",
+        "name": "Gare de Boigneville",
+        "code": "",
+        "territories": [
+          "TàD 4342"
+        ],
+        "routes": [
+          "TàD 4342"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.3784663331668394,
           48.34208956802877
         ]
@@ -12488,27 +12635,6 @@
         "routes": [
           "TàD 4342",
           "TàD 4343"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.3786678054612773,
-          48.34217160060337
-        ]
-      },
-      "properties": {
-        "id": "IDFM:485221",
-        "name": "Gare de Boigneville",
-        "code": "",
-        "territories": [
-          "TàD 4342"
-        ],
-        "routes": [
-          "TàD 4342"
         ]
       }
     },
@@ -13073,6 +13199,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.7291449676482116,
+          48.74545241829375
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495916",
+        "name": "Gare de Gretz-Armainvilliers",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.350832790725956,
           48.48492781080779
         ]
@@ -13599,12 +13746,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.315302710970623,
-          48.65347967362162
+          2.3154102550753746,
+          48.653561247641505
         ]
       },
       "properties": {
-        "id": "IDFM:11799",
+        "id": "IDFM:483617",
         "name": "Gare de Sainte-Geneviève-des-Bois",
         "code": "",
         "territories": [
@@ -13620,12 +13767,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3154102550753746,
-          48.653561247641505
+          2.315302710970623,
+          48.65347967362162
         ]
       },
       "properties": {
-        "id": "IDFM:483617",
+        "id": "IDFM:11799",
         "name": "Gare de Sainte-Geneviève-des-Bois",
         "code": "",
         "territories": [
@@ -13756,6 +13903,27 @@
         "code": "",
         "territories": [
           "TàD Roissy Fosses"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.75968090049199,
+          48.73864624674058
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16196",
+        "name": "Gare de Tournan",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
         ],
         "routes": [
           "TàD"
@@ -16813,12 +16981,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5766363875172535,
-          48.94989685043364
+          2.576392023278536,
+          48.949725128405206
         ]
       },
       "properties": {
-        "id": "IDFM:490578",
+        "id": "IDFM:490577",
         "name": "Jean Guimier",
         "code": "",
         "territories": [
@@ -16834,12 +17002,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.576392023278536,
-          48.949725128405206
+          2.5766363875172535,
+          48.94989685043364
         ]
       },
       "properties": {
-        "id": "IDFM:490577",
+        "id": "IDFM:490578",
         "name": "Jean Guimier",
         "code": "",
         "territories": [
@@ -19980,12 +20148,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.362635349960048,
-          48.53268929897715
+          2.3630166642104222,
+          48.53252041902086
         ]
       },
       "properties": {
-        "id": "IDFM:492920",
+        "id": "IDFM:492688",
         "name": "Le Bouchet",
         "code": "",
         "territories": [
@@ -20001,12 +20169,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3630166642104222,
-          48.53252041902086
+          2.362635349960048,
+          48.53268929897715
         ]
       },
       "properties": {
-        "id": "IDFM:492688",
+        "id": "IDFM:492920",
         "name": "Le Bouchet",
         "code": "",
         "territories": [
@@ -20362,12 +20530,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.345129954696678,
-          48.533097939875425
+          2.3446030759248573,
+          48.53298708468618
         ]
       },
       "properties": {
-        "id": "IDFM:492712",
+        "id": "IDFM:492711",
         "name": "Le Domaine",
         "code": "",
         "territories": [
@@ -20385,12 +20553,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3446030759248573,
-          48.53298708468618
+          2.345129954696678,
+          48.533097939875425
         ]
       },
       "properties": {
-        "id": "IDFM:492711",
+        "id": "IDFM:492712",
         "name": "Le Domaine",
         "code": "",
         "territories": [
@@ -21296,12 +21464,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5134747382647786,
-          48.95140173326391
+          2.5141461930488807,
+          48.9511436707861
         ]
       },
       "properties": {
-        "id": "IDFM:39010",
+        "id": "IDFM:490961",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -21317,12 +21485,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5141461930488807,
-          48.9511436707861
+          2.5134747382647786,
+          48.95140173326391
         ]
       },
       "properties": {
-        "id": "IDFM:490961",
+        "id": "IDFM:39010",
         "name": "Lenglen",
         "code": "",
         "territories": [
@@ -21487,12 +21655,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6672174647196227,
-          49.04741415637615
+          2.667567988974295,
+          49.04821538714674
         ]
       },
       "properties": {
-        "id": "IDFM:485277",
+        "id": "IDFM:483664",
         "name": "Les Archers",
         "code": "",
         "territories": [
@@ -21508,12 +21676,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.667567988974295,
-          49.04821538714674
+          2.6672174647196227,
+          49.04741415637615
         ]
       },
       "properties": {
-        "id": "IDFM:483664",
+        "id": "IDFM:485277",
         "name": "Les Archers",
         "code": "",
         "territories": [
@@ -21976,12 +22144,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.714280021688436,
-          49.05863996704197
+          2.714526937516877,
+          49.058523663490014
         ]
       },
       "properties": {
-        "id": "IDFM:480897",
+        "id": "IDFM:487485",
         "name": "Les Chênes",
         "code": "",
         "territories": [
@@ -21997,12 +22165,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.714526937516877,
-          49.058523663490014
+          2.714280021688436,
+          49.05863996704197
         ]
       },
       "properties": {
-        "id": "IDFM:487485",
+        "id": "IDFM:480897",
         "name": "Les Chênes",
         "code": "",
         "territories": [
@@ -23017,12 +23185,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3037779918744707,
-          48.64519131240857
+          2.3036973901916715,
+          48.645127874976744
         ]
       },
       "properties": {
-        "id": "IDFM:483622",
+        "id": "IDFM:483625",
         "name": "Les Palefreniers",
         "code": "",
         "territories": [
@@ -23038,12 +23206,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3036973901916715,
-          48.645127874976744
+          2.3037779918744707,
+          48.64519131240857
         ]
       },
       "properties": {
-        "id": "IDFM:483625",
+        "id": "IDFM:483622",
         "name": "Les Palefreniers",
         "code": "",
         "territories": [
@@ -23168,12 +23336,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6912669166321246,
-          49.065533509326805
+          2.691349820686472,
+          49.06539884943325
         ]
       },
       "properties": {
-        "id": "IDFM:481043",
+        "id": "IDFM:481045",
         "name": "Les Prés Boucher",
         "code": "",
         "territories": [
@@ -23189,12 +23357,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.691349820686472,
-          49.06539884943325
+          2.6912669166321246,
+          49.065533509326805
         ]
       },
       "properties": {
-        "id": "IDFM:481045",
+        "id": "IDFM:481043",
         "name": "Les Prés Boucher",
         "code": "",
         "territories": [
@@ -23527,27 +23695,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.302948232658907,
-          48.63818816890947
-        ]
-      },
-      "properties": {
-        "id": "IDFM:483626",
-        "name": "Les Tilleuls",
-        "code": "",
-        "territories": [
-          "TàD 4595"
-        ],
-        "routes": [
-          "TàD 4595"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.4530466158199977,
           49.09637153694906
         ]
@@ -23561,6 +23708,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.302948232658907,
+          48.63818816890947
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483626",
+        "name": "Les Tilleuls",
+        "code": "",
+        "territories": [
+          "TàD 4595"
+        ],
+        "routes": [
+          "TàD 4595"
         ]
       }
     },
@@ -23718,12 +23886,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.7923183220784273,
-          49.07324051650285
+          2.793839151606571,
+          49.07281154666793
         ]
       },
       "properties": {
-        "id": "IDFM:38374",
+        "id": "IDFM:423535",
         "name": "Les Écoles",
         "code": "",
         "territories": [
@@ -23739,12 +23907,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.793839151606571,
-          49.07281154666793
+          2.7923183220784273,
+          49.07324051650285
         ]
       },
       "properties": {
-        "id": "IDFM:423535",
+        "id": "IDFM:38374",
         "name": "Les Écoles",
         "code": "",
         "territories": [
@@ -25142,27 +25310,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3270799681203056,
-          49.02740806452239
-        ]
-      },
-      "properties": {
-        "id": "IDFM:14234",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Eaubonne Domont"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.239581492126916,
           48.41476858655735
         ]
@@ -25196,6 +25343,27 @@
         "code": "",
         "territories": [
           "TàD Balade en Provinois"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3270799681203056,
+          49.02740806452239
+        ]
+      },
+      "properties": {
+        "id": "IDFM:14234",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Eaubonne Domont"
         ],
         "routes": [
           "TàD"
@@ -26331,6 +26499,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.36056018500943,
+          48.49292430038563
+        ]
+      },
+      "properties": {
+        "id": "IDFM:485653",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD 4305"
+        ],
+        "routes": [
+          "TàD 4305"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.499277563932171,
           49.078715936683025
         ]
@@ -26490,6 +26679,31 @@
           "TàD Pays de Limours"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.664845469683524,
+          48.914798740908296
+        ]
+      },
+      "properties": {
+        "id": "IDFM:493049",
+        "name": "Mairie",
+        "code": "",
+        "territories": [
+          "TàD Bassin Chellois",
+          "TàD Desserte Hôpital",
+          "TàD Dimanche"
+        ],
+        "routes": [
+          "TàD",
+          "TàD",
           "TàD"
         ]
       }
@@ -27216,31 +27430,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.664845469683524,
-          48.914798740908296
-        ]
-      },
-      "properties": {
-        "id": "IDFM:493049",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD Bassin Chellois",
-          "TàD Desserte Hôpital",
-          "TàD Dimanche"
-        ],
-        "routes": [
-          "TàD",
-          "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.3601955357913136,
           48.49285936320734
         ]
@@ -27342,27 +27531,6 @@
         ],
         "routes": [
           "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.36056018500943,
-          48.49292430038563
-        ]
-      },
-      "properties": {
-        "id": "IDFM:485653",
-        "name": "Mairie",
-        "code": "",
-        "territories": [
-          "TàD 4305"
-        ],
-        "routes": [
-          "TàD 4305"
         ]
       }
     },
@@ -29625,6 +29793,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.734774964614304,
+          48.74284775890987
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16307",
+        "name": "Monument 1",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.734707928643948,
+          48.74265873254091
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16306",
+        "name": "Monument 2",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.072207518522307,
           49.153569144692526
         ]
@@ -30227,12 +30437,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9082906998832607,
-          48.96541073709123
+          2.9083728818016086,
+          48.96527591514581
         ]
       },
       "properties": {
-        "id": "IDFM:485752",
+        "id": "IDFM:485749",
         "name": "Newton",
         "code": "",
         "territories": [
@@ -30248,12 +30458,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.9083728818016086,
-          48.96527591514581
+          2.9082906998832607,
+          48.96541073709123
         ]
       },
       "properties": {
-        "id": "IDFM:485749",
+        "id": "IDFM:485752",
         "name": "Newton",
         "code": "",
         "territories": [
@@ -30430,6 +30640,48 @@
         "code": "",
         "territories": [
           "TàD Courtaboeuf"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.713915506885961,
+          48.73755598412765
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16308",
+        "name": "Ombrages Parc",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7141051854172535,
+          48.73768235749175
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16309",
+        "name": "Ombrages Parc",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
         ],
         "routes": [
           "TàD"
@@ -31960,6 +32212,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.726860476886266,
+          48.737595298378935
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495840",
+        "name": "Pierre et Marie Curie",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7269426744750946,
+          48.73747856172913
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16311",
+        "name": "Pierre et Marie Curie",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.432967847928689,
           48.99173902761554
         ]
@@ -32457,6 +32751,48 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.717215414210702,
+          48.73836433103428
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16298",
+        "name": "Place Clément Ader",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.716971285423661,
+          48.738246827836505
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16297",
+        "name": "Place Clément Ader",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
         ],
         "routes": [
           "TàD"
@@ -33291,12 +33627,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.885503092844154,
-          49.001293195823756
+          1.8854222575886053,
+          49.0012384876572
         ]
       },
       "properties": {
-        "id": "IDFM:32779",
+        "id": "IDFM:490501",
         "name": "Place du Tilleul",
         "code": "",
         "territories": [
@@ -33312,12 +33648,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8854222575886053,
-          49.0012384876572
+          1.885503092844154,
+          49.001293195823756
         ]
       },
       "properties": {
-        "id": "IDFM:490501",
+        "id": "IDFM:32779",
         "name": "Place du Tilleul",
         "code": "",
         "territories": [
@@ -36652,27 +36988,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.2896987213385893,
-          48.64339012745536
-        ]
-      },
-      "properties": {
-        "id": "IDFM:483683",
-        "name": "Rue de Paris",
-        "code": "",
-        "territories": [
-          "TàD 4595"
-        ],
-        "routes": [
-          "TàD 4595"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.127145114446166,
           48.667296716827266
         ]
@@ -36686,6 +37001,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2896987213385893,
+          48.64339012745536
+        ]
+      },
+      "properties": {
+        "id": "IDFM:483683",
+        "name": "Rue de Paris",
+        "code": "",
+        "territories": [
+          "TàD 4595"
+        ],
+        "routes": [
+          "TàD 4595"
         ]
       }
     },
@@ -38969,12 +39305,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5132735169764007,
-          48.9481006275359
+          2.5144860775202695,
+          48.948375323137206
         ]
       },
       "properties": {
-        "id": "IDFM:480752",
+        "id": "IDFM:39023",
         "name": "Savigny",
         "code": "",
         "territories": [
@@ -38990,12 +39326,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5144860775202695,
-          48.948375323137206
+          2.5132735169764007,
+          48.9481006275359
         ]
       },
       "properties": {
-        "id": "IDFM:39023",
+        "id": "IDFM:480752",
         "name": "Savigny",
         "code": "",
         "territories": [
@@ -39189,6 +39525,48 @@
         "code": "",
         "territories": [
           "TàD Bassée"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7313689034485313,
+          48.741419065057684
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16315",
+        "name": "Singe Vert",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.730675832809274,
+          48.74132756183288
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16316",
+        "name": "Singe Vert",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
         ],
         "routes": [
           "TàD"
@@ -39695,6 +40073,48 @@
         "code": "",
         "territories": [
           "TàD Roissy Sud"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7174447561003747,
+          48.736188274583
+        ]
+      },
+      "properties": {
+        "id": "IDFM:495839",
+        "name": "Stade Laumondé",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7176761054357397,
+          48.73615284506529
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16318",
+        "name": "Stade Laumondé",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
         ],
         "routes": [
           "TàD"
@@ -41045,6 +41465,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.723327329289227,
+          48.739727781751306
+        ]
+      },
+      "properties": {
+        "id": "IDFM:6326",
+        "name": "Victor Hugo",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.722947579678828,
+          48.739538023038904
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16321",
+        "name": "Victor Hugo",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0280661343398965,
           49.074768167972735
         ]
@@ -41087,12 +41549,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.904182865525922,
-          48.963761930060805
+          2.904346517107512,
+          48.963887953336496
         ]
       },
       "properties": {
-        "id": "IDFM:485738",
+        "id": "IDFM:485740",
         "name": "Vide Arpents",
         "code": "",
         "territories": [
@@ -41108,12 +41570,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.904346517107512,
-          48.963887953336496
+          2.904182865525922,
+          48.963761930060805
         ]
       },
       "properties": {
-        "id": "IDFM:485740",
+        "id": "IDFM:485738",
         "name": "Vide Arpents",
         "code": "",
         "territories": [
@@ -41247,6 +41709,48 @@
         ],
         "routes": [
           "TàD 4592"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.73729807361521,
+          48.73599976582048
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16304",
+        "name": "Vieux Moulin 1",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7374607892174683,
+          48.736090065933034
+        ]
+      },
+      "properties": {
+        "id": "IDFM:16305",
+        "name": "Vieux Moulin 2",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },
@@ -43092,27 +43596,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3404859311157433,
-          48.4553894744252
-        ]
-      },
-      "properties": {
-        "id": "IDFM:415596",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD 4306"
-        ],
-        "routes": [
-          "TàD 4306"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.2636379492984884,
           48.536201403556106
         ]
@@ -43147,6 +43630,27 @@
         ],
         "routes": [
           "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3404859311157433,
+          48.4553894744252
+        ]
+      },
+      "properties": {
+        "id": "IDFM:415596",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD 4306"
+        ],
+        "routes": [
+          "TàD 4306"
         ]
       }
     },
@@ -43283,6 +43787,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.7388432809341428,
+          48.73969977243111
+        ]
+      },
+      "properties": {
+        "id": "IDFM:6325",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.089951428933158,
           48.47026784234617
         ]
@@ -43369,6 +43894,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.7387336398851048,
+          48.73987042205068
+        ]
+      },
+      "properties": {
+        "id": "IDFM:477301",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Gretz-Tournan"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.075870075796412,
           48.59328476901168
         ]
@@ -43379,6 +43925,27 @@
         "code": "",
         "territories": [
           "TàD Nangis / Saint-Just"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5933250302771995,
+          49.01746862413515
+        ]
+      },
+      "properties": {
+        "id": "IDFM:424497",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Roissy Othis"
         ],
         "routes": [
           "TàD"
@@ -43404,27 +43971,6 @@
         ],
         "routes": [
           "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.5933250302771995,
-          49.01746862413515
-        ]
-      },
-      "properties": {
-        "id": "IDFM:424497",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Roissy Othis"
-        ],
-        "routes": [
           "TàD"
         ]
       }
@@ -43927,27 +44473,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490510",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.9388197080926486,
           48.29963651310295
         ]
@@ -44089,6 +44614,27 @@
         "routes": [
           "TàD 4342",
           "TàD 4343"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
         ]
       }
     },

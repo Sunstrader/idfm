@@ -33627,12 +33627,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.885503092844154,
-          49.001293195823756
+          1.8854222575886053,
+          49.0012384876572
         ]
       },
       "properties": {
-        "id": "IDFM:32779",
+        "id": "IDFM:490501",
         "name": "Place du Tilleul",
         "code": "",
         "territories": [
@@ -33648,12 +33648,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8854222575886053,
-          49.0012384876572
+          1.885503092844154,
+          49.001293195823756
         ]
       },
       "properties": {
-        "id": "IDFM:490501",
+        "id": "IDFM:32779",
         "name": "Place du Tilleul",
         "code": "",
         "territories": [
@@ -34653,12 +34653,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.5539135831880837,
-          48.98371596505874
+          2.554067645453785,
+          48.98327591502763
         ]
       },
       "properties": {
-        "id": "IDFM:490594",
+        "id": "IDFM:39248",
         "name": "Poste",
         "code": "",
         "territories": [
@@ -34674,12 +34674,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.554067645453785,
-          48.98327591502763
+          2.5539135831880837,
+          48.98371596505874
         ]
       },
       "properties": {
-        "id": "IDFM:39248",
+        "id": "IDFM:490594",
         "name": "Poste",
         "code": "",
         "territories": [
@@ -43829,29 +43829,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6916035277342822,
-          49.036527314339956
-        ]
-      },
-      "properties": {
-        "id": "IDFM:423551",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Goêle",
-          "TàD Roissy Saint-Pathus"
-        ],
-        "routes": [
-          "TàD",
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           1.8865783856050256,
           49.15135688314206
         ]
@@ -44473,6 +44450,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.8937860435938834,
+          49.00770980162359
+        ]
+      },
+      "properties": {
+        "id": "IDFM:490510",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Nord Meulan - Les Mureaux"
+        ],
+        "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.9388197080926486,
           48.29963651310295
         ]
@@ -44622,27 +44620,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.8937860435938834,
-          49.00770980162359
-        ]
-      },
-      "properties": {
-        "id": "IDFM:490510",
-        "name": "Église",
-        "code": "",
-        "territories": [
-          "TàD Nord Meulan - Les Mureaux"
-        ],
-        "routes": [
-          "TàD"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           3.0615206605483953,
           48.45253649164798
         ]
@@ -44655,6 +44632,29 @@
           "TàD Montois"
         ],
         "routes": [
+          "TàD"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6916035277342822,
+          49.036527314339956
+        ]
+      },
+      "properties": {
+        "id": "IDFM:423551",
+        "name": "Église",
+        "code": "",
+        "territories": [
+          "TàD Goêle",
+          "TàD Roissy Saint-Pathus"
+        ],
+        "routes": [
+          "TàD",
           "TàD"
         ]
       }
